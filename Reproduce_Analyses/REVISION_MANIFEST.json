@@ -1,0 +1,22 @@
+{
+  "scope": "Array revision analyses: code, recorded results and the inputs they read.",
+  "files": {
+    "REVISION_README.txt": "b01b27ae4b8cb61d8743a69a9647a5bc1d8e947ad94a4b40a5678d8ce7120853",
+    "repeat_revision_analyses.py": "a421867731c87bd7015a64bb0f2e3425abe0513893c0d2d812d9c7ec01397b88",
+    "revision_code/brazzaville_aggregation_sweep.py": "c92c06993d54a2adad440647b1c33519cc8f51523a2264e7f53f8bf2b76ab731",
+    "revision_code/brazzaville_conversion_perturbation.py": "a90fac7e9dce88c9b2882fdf36267504e7702ad8b1c4d867136b677543c67deb",
+    "revision_code/uk_alternative_partitions.py": "149fc142800e245a01b89f02dbee8dc88e0896f0c9064facfc3e13e89c8e40bb",
+    "revision_results/brazzaville_aggregation_sweep/product_rows.csv": "5acabc22bb13181d1f97dffd2c9e3458670bbb89f43a9b3fba4d4ad7b7c0d62b",
+    "revision_results/brazzaville_aggregation_sweep/RESULTS.json": "93475abb19ff3b3a2330daa632d9a4a04a0ce8c18c96429187efb6e86558cac2",
+    "revision_results/brazzaville_conversion_perturbation/RESULTS.json": "ca7cd87a9adb3a535d5c8d44e8a722fc2a535ef30048ff398353f40d27d2c2a5",
+    "revision_results/uk_alternative_partitions/RESULTS.json": "3244494530a1ca2536bbb83c242270aba526d16587a3d33cc025947ec25ed9d9",
+    "inputs/cattle-movements-to-slaughterhouses-during-2010.csv": "23584327dde9a6f6e59efe1281204cdaf5b9f6a3c69aed9233e43c0c7c163875",
+    "inputs/brazzaville/dt_produce_flows_retail_market.csv": "71b5e06c2af23ddc009df9281f33028d7dfc113578d6de02b4a4853d390287d1",
+    "code/african_reporting.py": "85ae38a53bb3624f81c545659eb6b5da4669044473707a42faa5cc4beb3a9312",
+    "code/production_compositional.py": "180f594ff860e623e5fcb55fe0db29b2e3612112b1c1a7cd3e8dc68e947775c2",
+    "code/production_tree.py": "a8953442fb1a388205b410210210e0310c8147d55b6fd0bf6b60088fbbb24b6c",
+    "recorded_results/decision/RESULTS.json": "d9a1ada815bfb839aba35526334c98d6fbde5513e5d40ad43490c28b1c1cff82",
+    "recorded_results/african_reporting/RESULTS.json": "123809889b82462351722a66d4f333f1e7ec408de204caf3b94c3297c854a8f6",
+    "recorded_results/african_reporting/product_thresholds.csv": "99dc156736d3f2d3bb3e33d00dee3ad2a71e43af3cca048e7faea3ee1261dbe3"
+  }
+}

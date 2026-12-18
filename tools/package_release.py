@@ -27,10 +27,11 @@ EXCLUDED_PARTS = {
     '__pycache__', '.git', '.venv', 'node_modules', 'private_editor_data', 'private_review',
     '.version_backups', 'dist', 'build', 'fresh_runs', 'rollback', 'history', 'credentials',
 }
-ANALYSIS_DIRS = {'code', 'inputs', 'recorded_results', 'generated_figures'}
+ANALYSIS_DIRS = {'code', 'inputs', 'recorded_results', 'generated_figures', 'revision_code', 'revision_results'}
 ANALYSIS_FILES = {
     'INPUT_HASHES.json', 'MANIFEST.json', 'PROTOCOL.json', 'PROTOCOL_AMENDMENT.txt', 'README.txt',
-    'Repeat analyses.cmd', 'repeat_analyses.py', 'requirements-figures.txt',
+    'Repeat analyses.cmd', 'repeat_analyses.py', 'repeat_revision_analyses.py', 'REVISION_MANIFEST.json', 'REVISION_README.txt',
+    'requirements-figures.txt',
     'requirements-recorded.txt', 'requirements.txt',
 }
 GENERATED_MANIFESTS = {'SOURCE_MANIFEST.json', 'DISTRIBUTION_MANIFEST.json', 'RELEASE_MANIFEST.json'}
