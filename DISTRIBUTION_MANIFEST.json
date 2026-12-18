@@ -501,7 +501,7 @@
     {
       "path": "SOURCE_MANIFEST.json",
       "bytes": 40443,
-      "sha256": "045f5ed47c7baee83a311fbb7fc0c469ec4a4a7f8b09003f30ca21a5ddecb973"
+      "sha256": "e8dd01c1fdddc9433451aa7eb2df9d330b07b71b64a2021b206564e9395620ed"
     },
     {
       "path": "STRUCTURAL_REVISION.json",
@@ -1255,8 +1255,8 @@
     },
     {
       "path": "src/temflow/data/STRUCTURAL_INPUT_GUIDE.md",
-      "bytes": 6156,
-      "sha256": "0081bd2a6c3e6a57c16d7f6ad14eac1e54d0f3e142aa06c56aae304bd28aaf5f"
+      "bytes": 6160,
+      "sha256": "df33a1dfe46a9dad8e483a40a726bc88804a6f4882536356165fee92fe3f1087"
     },
     {
       "path": "src/temflow/data/TEMFLOW_DATED_RECORD_EXAMPLE.csv",
