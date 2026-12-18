@@ -1,0 +1,496 @@
+{
+  "title": "Brazzaville aggregation sweep: report grouping versus width and decision resolution",
+  "status": "Retrospective scenario evaluation; not independent field validation",
+  "raw_sha256": "71b5e06c2af23ddc009df9281f33028d7dfc113578d6de02b4a4853d390287d1",
+  "markets": 14,
+  "products": [
+    "Amarante",
+    "Aubergine violette",
+    "Baselle",
+    "Carotte",
+    "Chou pomme",
+    "Ciboule",
+    "Concombre",
+    "Courgette",
+    "Grande morelle",
+    "Haricot vert",
+    "Laitue",
+    "Morelle amere",
+    "Oseille de guinee",
+    "Piment",
+    "Poivron",
+    "Tomate"
+  ],
+  "thresholds": [
+    0.05,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "group_counts": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    14
+  ],
+  "grouping_rules": {
+    "ranking": "Markets ranked by Rainy-season volume, largest first; ties broken by market name.",
+    "consecutive": "Ranked list cut into k consecutive blocks; sizes differ by at most one, larger blocks first.",
+    "folded": "Ranked markets dealt to groups 1..k then k..1 (boustrophedon); k=7 equals the manuscript's paired design."
+  },
+  "bounds_rule": "Exact archived total retained. A single lost group total is recovered by conservation. Markets in groups of two or more lie in [0, group total]; a market alone in its group is fixed at its value.",
+  "correction": "An earlier local version gave single-market groups the range [0, value] instead of fixing them, which reported 7.14% for 14 reports; the correct width is 0%.",
+  "sweep": [
+    {
+      "rule": "consecutive",
+      "reports": 1,
+      "group_sizes": "14",
+      "products": 16,
+      "worst_single_loss_mean_width_median_pct": 100.0,
+      "worst_single_loss_mean_width_range_pct": [
+        100.0,
+        100.0
+      ],
+      "robust_decisions": {
+        "5pct": {
+          "above": 0,
+          "below": 0,
+          "resolved": 0,
+          "market_product_cells": 224
+        },
+        "10pct": {
+          "above": 0,
+          "below": 0,
+          "resolved": 0,
+          "market_product_cells": 224
+        },
+        "25pct": {
+          "above": 0,
+          "below": 0,
+          "resolved": 0,
+          "market_product_cells": 224
+        },
+        "50pct": {
+          "above": 0,
+          "below": 0,
+          "resolved": 0,
+          "market_product_cells": 224
+        }
+      }
+    },
+    {
+      "rule": "consecutive",
+      "reports": 2,
+      "group_sizes": "7/7",
+      "products": 16,
+      "worst_single_loss_mean_width_median_pct": 50.0,
+      "worst_single_loss_mean_width_range_pct": [
+        50.0,
+        50.0
+      ],
+      "robust_decisions": {
+        "5pct": {
+          "above": 0,
+          "below": 0,
+          "resolved": 0,
+          "market_product_cells": 224
+        },
+        "10pct": {
+          "above": 0,
+          "below": 0,
+          "resolved": 0,
+          "market_product_cells": 224
+        },
+        "25pct": {
+          "above": 0,
+          "below": 70,
+          "resolved": 70,
+          "market_product_cells": 224
+        },
+        "50pct": {
+          "above": 0,
+          "below": 112,
+          "resolved": 112,
+          "market_product_cells": 224
+        }
+      }
+    },
+    {
+      "rule": "consecutive",
+      "reports": 3,
+      "group_sizes": "5/5/4",
+      "products": 16,
+      "worst_single_loss_mean_width_median_pct": 35.12,
+      "worst_single_loss_mean_width_range_pct": [
+        33.71,
+        35.48
+      ],
+      "robust_decisions": {
+        "5pct": {
+          "above": 0,
+          "below": 16,
+          "resolved": 16,
+          "market_product_cells": 224
+        },
+        "10pct": {
+          "above": 0,
+          "below": 45,
+          "resolved": 45,
+          "market_product_cells": 224
+        },
+        "25pct": {
+          "above": 0,
+          "below": 95,
+          "resolved": 95,
+          "market_product_cells": 224
+        },
+        "50pct": {
+          "above": 0,
+          "below": 154,
+          "resolved": 154,
+          "market_product_cells": 224
+        }
+      }
+    },
+    {
+      "rule": "consecutive",
+      "reports": 4,
+      "group_sizes": "4/4/3/3",
+      "products": 16,
+      "worst_single_loss_mean_width_median_pct": 27.52,
+      "worst_single_loss_mean_width_range_pct": [
+        25.97,
+        28.03
+      ],
+      "robust_decisions": {
+        "5pct": {
+          "above": 0,
+          "below": 31,
+          "resolved": 31,
+          "market_product_cells": 224
+        },
+        "10pct": {
+          "above": 0,
+          "below": 70,
+          "resolved": 70,
+          "market_product_cells": 224
+        },
+        "25pct": {
+          "above": 0,
+          "below": 133,
+          "resolved": 133,
+          "market_product_cells": 224
+        },
+        "50pct": {
+          "above": 0,
+          "below": 184,
+          "resolved": 184,
+          "market_product_cells": 224
+        }
+      }
+    },
+    {
+      "rule": "consecutive",
+      "reports": 7,
+      "group_sizes": "2/2/2/2/2/2/2",
+      "products": 16,
+      "worst_single_loss_mean_width_median_pct": 14.29,
+      "worst_single_loss_mean_width_range_pct": [
+        14.29,
+        14.29
+      ],
+      "robust_decisions": {
+        "5pct": {
+          "above": 0,
+          "below": 80,
+          "resolved": 80,
+          "market_product_cells": 224
+        },
+        "10pct": {
+          "above": 0,
+          "below": 120,
+          "resolved": 120,
+          "market_product_cells": 224
+        },
+        "25pct": {
+          "above": 0,
+          "below": 182,
+          "resolved": 182,
+          "market_product_cells": 224
+        },
+        "50pct": {
+          "above": 0,
+          "below": 214,
+          "resolved": 214,
+          "market_product_cells": 224
+        }
+      }
+    },
+    {
+      "rule": "consecutive",
+      "reports": 14,
+      "group_sizes": "1/1/1/1/1/1/1/1/1/1/1/1/1/1",
+      "products": 16,
+      "worst_single_loss_mean_width_median_pct": 0.0,
+      "worst_single_loss_mean_width_range_pct": [
+        0.0,
+        0.0
+      ],
+      "robust_decisions": {
+        "5pct": {
+          "above": 88,
+          "below": 136,
+          "resolved": 224,
+          "market_product_cells": 224
+        },
+        "10pct": {
+          "above": 48,
+          "below": 176,
+          "resolved": 224,
+          "market_product_cells": 224
+        },
+        "25pct": {
+          "above": 14,
+          "below": 210,
+          "resolved": 224,
+          "market_product_cells": 224
+        },
+        "50pct": {
+          "above": 2,
+          "below": 222,
+          "resolved": 224,
+          "market_product_cells": 224
+        }
+      }
+    },
+    {
+      "rule": "folded",
+      "reports": 1,
+      "group_sizes": "14",
+      "products": 16,
+      "worst_single_loss_mean_width_median_pct": 100.0,
+      "worst_single_loss_mean_width_range_pct": [
+        100.0,
+        100.0
+      ],
+      "robust_decisions": {
+        "5pct": {
+          "above": 0,
+          "below": 0,
+          "resolved": 0,
+          "market_product_cells": 224
+        },
+        "10pct": {
+          "above": 0,
+          "below": 0,
+          "resolved": 0,
+          "market_product_cells": 224
+        },
+        "25pct": {
+          "above": 0,
+          "below": 0,
+          "resolved": 0,
+          "market_product_cells": 224
+        },
+        "50pct": {
+          "above": 0,
+          "below": 0,
+          "resolved": 0,
+          "market_product_cells": 224
+        }
+      }
+    },
+    {
+      "rule": "folded",
+      "reports": 2,
+      "group_sizes": "7/7",
+      "products": 16,
+      "worst_single_loss_mean_width_median_pct": 50.0,
+      "worst_single_loss_mean_width_range_pct": [
+        50.0,
+        50.0
+      ],
+      "robust_decisions": {
+        "5pct": {
+          "above": 0,
+          "below": 0,
+          "resolved": 0,
+          "market_product_cells": 224
+        },
+        "10pct": {
+          "above": 0,
+          "below": 0,
+          "resolved": 0,
+          "market_product_cells": 224
+        },
+        "25pct": {
+          "above": 0,
+          "below": 21,
+          "resolved": 21,
+          "market_product_cells": 224
+        },
+        "50pct": {
+          "above": 0,
+          "below": 112,
+          "resolved": 112,
+          "market_product_cells": 224
+        }
+      }
+    },
+    {
+      "rule": "folded",
+      "reports": 3,
+      "group_sizes": "5/5/4",
+      "products": 16,
+      "worst_single_loss_mean_width_median_pct": 34.39,
+      "worst_single_loss_mean_width_range_pct": [
+        31.81,
+        35.44
+      ],
+      "robust_decisions": {
+        "5pct": {
+          "above": 0,
+          "below": 4,
+          "resolved": 4,
+          "market_product_cells": 224
+        },
+        "10pct": {
+          "above": 0,
+          "below": 8,
+          "resolved": 8,
+          "market_product_cells": 224
+        },
+        "25pct": {
+          "above": 0,
+          "below": 76,
+          "resolved": 76,
+          "market_product_cells": 224
+        },
+        "50pct": {
+          "above": 0,
+          "below": 170,
+          "resolved": 170,
+          "market_product_cells": 224
+        }
+      }
+    },
+    {
+      "rule": "folded",
+      "reports": 4,
+      "group_sizes": "3/3/4/4",
+      "products": 16,
+      "worst_single_loss_mean_width_median_pct": 24.18,
+      "worst_single_loss_mean_width_range_pct": [
+        22.3,
+        25.77
+      ],
+      "robust_decisions": {
+        "5pct": {
+          "above": 0,
+          "below": 14,
+          "resolved": 14,
+          "market_product_cells": 224
+        },
+        "10pct": {
+          "above": 0,
+          "below": 42,
+          "resolved": 42,
+          "market_product_cells": 224
+        },
+        "25pct": {
+          "above": 0,
+          "below": 134,
+          "resolved": 134,
+          "market_product_cells": 224
+        },
+        "50pct": {
+          "above": 0,
+          "below": 197,
+          "resolved": 197,
+          "market_product_cells": 224
+        }
+      }
+    },
+    {
+      "rule": "folded",
+      "reports": 7,
+      "group_sizes": "2/2/2/2/2/2/2",
+      "products": 16,
+      "worst_single_loss_mean_width_median_pct": 14.29,
+      "worst_single_loss_mean_width_range_pct": [
+        14.29,
+        14.29
+      ],
+      "robust_decisions": {
+        "5pct": {
+          "above": 0,
+          "below": 50,
+          "resolved": 50,
+          "market_product_cells": 224
+        },
+        "10pct": {
+          "above": 0,
+          "below": 108,
+          "resolved": 108,
+          "market_product_cells": 224
+        },
+        "25pct": {
+          "above": 0,
+          "below": 188,
+          "resolved": 188,
+          "market_product_cells": 224
+        },
+        "50pct": {
+          "above": 0,
+          "below": 216,
+          "resolved": 216,
+          "market_product_cells": 224
+        }
+      }
+    },
+    {
+      "rule": "folded",
+      "reports": 14,
+      "group_sizes": "1/1/1/1/1/1/1/1/1/1/1/1/1/1",
+      "products": 16,
+      "worst_single_loss_mean_width_median_pct": 0.0,
+      "worst_single_loss_mean_width_range_pct": [
+        0.0,
+        0.0
+      ],
+      "robust_decisions": {
+        "5pct": {
+          "above": 88,
+          "below": 136,
+          "resolved": 224,
+          "market_product_cells": 224
+        },
+        "10pct": {
+          "above": 48,
+          "below": 176,
+          "resolved": 224,
+          "market_product_cells": 224
+        },
+        "25pct": {
+          "above": 14,
+          "below": 210,
+          "resolved": 224,
+          "market_product_cells": 224
+        },
+        "50pct": {
+          "above": 2,
+          "below": 222,
+          "resolved": 224,
+          "market_product_cells": 224
+        }
+      }
+    }
+  ],
+  "validation": {
+    "lp_solves": 33152,
+    "maximum_lp_absolute_gap_share": 3.469446951953614e-16,
+    "folded_k7_matches_recorded_paired_robust_decisions": true
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "title": "UK cattle movements 2010: alternative fit / calibration / test month partitions",
+  "status": "Retrospective sensitivity analysis",
+  "raw_sha256": "23584327dde9a6f6e59efe1281204cdaf5b9f6a3c69aed9233e43c0c7c163875",
+  "method": "Total-variation intervals at the 90% calibration quantile, as in decision_analysis.py",
+  "original_matches_recorded_decision_results": true,
+  "partitions": [
+    {
+      "label": "original",
+      "fit_months": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "calibration_months": [
+        "Jun",
+        "Jul",
+        "Aug"
+      ],
+      "test_months": [
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "tv_radius": {
+        "direct": 0.3333333333333333,
+        "indirect": 0.48609964216900625
+      },
+      "calibration_counts": {
+        "direct": 201,
+        "indirect": 198
+      },
+      "sources": 68,
+      "positive_compartments": 6430,
+      "positive_coverage": 0.995334370139969,
+      "median_positive_width_over_remainder": 0.48798734563831836,
+      "full_set_cases": 534,
+      "full_set_coverage": 0.8745318352059925,
+      "production_kernel_max_gap": 0.0
+    },
+    {
+      "label": "shifted_early",
+      "fit_months": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr"
+      ],
+      "calibration_months": [
+        "May",
+        "Jun",
+        "Jul",
+        "Aug"
+      ],
+      "test_months": [
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "tv_radius": {
+        "direct": 0.3246093993800321,
+        "indirect": 0.49050474762618695
+      },
+      "calibration_counts": {
+        "direct": 268,
+        "indirect": 264
+      },
+      "sources": 68,
+      "positive_compartments": 6319,
+      "positive_coverage": 0.993986390251622,
+      "median_positive_width_over_remainder": 0.49197416536940614,
+      "full_set_cases": 534,
+      "full_set_coverage": 0.8689138576779026,
+      "production_kernel_max_gap": 1.4210854715202004e-14
+    },
+    {
+      "label": "shifted_late",
+      "fit_months": [
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun"
+      ],
+      "calibration_months": [
+        "Jul",
+        "Aug",
+        "Sep"
+      ],
+      "test_months": [
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "tv_radius": {
+        "direct": 0.3396965386439071,
+        "indirect": 0.47008547008547014
+      },
+      "calibration_counts": {
+        "direct": 201,
+        "indirect": 198
+      },
+      "sources": 68,
+      "positive_compartments": 4866,
+      "positive_coverage": 0.9958898479243732,
+      "median_positive_width_over_remainder": 0.4724115022622486,
+      "full_set_cases": 401,
+      "full_set_coverage": 0.8753117206982544,
+      "production_kernel_max_gap": 6.821210263296962e-13
+    }
+  ]
+}

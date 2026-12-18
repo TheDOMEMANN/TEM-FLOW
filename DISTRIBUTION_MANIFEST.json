@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "revision": "2026-10-05",
-  "file_count": 332,
+  "file_count": 342,
   "files": [
     {
       "path": ".gitattributes",
@@ -20,8 +20,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 2753,
-      "sha256": "387c970ecc9f4e5dc450c9435f0c7091c014bbfa307c27da342012645c5b0a7b"
+      "bytes": 3643,
+      "sha256": "60116a462ee9ce64aca87bbefb85f39c79c84f9bad8125d187dcfc46de427547"
     },
     {
       "path": "CITATION.cff",
@@ -167,6 +167,16 @@
       "path": "Reproduce_Analyses/README.txt",
       "bytes": 7045,
       "sha256": "ffca63d9d5327807ab5513fe2c1b93921fe491ad6030ada2cbd50d24bd464532"
+    },
+    {
+      "path": "Reproduce_Analyses/REVISION_MANIFEST.json",
+      "bytes": 2183,
+      "sha256": "eedc7b707161baa9cfc57a3ac1692fc9873a7efcdd407d8f9021035c3583e1c8"
+    },
+    {
+      "path": "Reproduce_Analyses/REVISION_README.txt",
+      "bytes": 2876,
+      "sha256": "b01b27ae4b8cb61d8743a69a9647a5bc1d8e947ad94a4b40a5678d8ce7120853"
     },
     {
       "path": "Reproduce_Analyses/Repeat analyses.cmd",
@@ -469,6 +479,11 @@
       "sha256": "5deb8f97eca9e5e56565db1c97af328b9c84cc9426aa9293f7e04c572efc2270"
     },
     {
+      "path": "Reproduce_Analyses/repeat_revision_analyses.py",
+      "bytes": 6295,
+      "sha256": "a421867731c87bd7015a64bb0f2e3425abe0513893c0d2d812d9c7ec01397b88"
+    },
+    {
       "path": "Reproduce_Analyses/requirements-figures.txt",
       "bytes": 20,
       "sha256": "12e3d3c71d6161926b7ce4fac2ca20ff83fc55bc2721c53dd002d084c6c532db"
@@ -482,6 +497,41 @@
       "path": "Reproduce_Analyses/requirements.txt",
       "bytes": 31,
       "sha256": "f928563730722a04fc19e8665fcd5f8325b12a4fd129dfb69262605f7b824c13"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_code/brazzaville_aggregation_sweep.py",
+      "bytes": 11853,
+      "sha256": "c92c06993d54a2adad440647b1c33519cc8f51523a2264e7f53f8bf2b76ab731"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_code/brazzaville_conversion_perturbation.py",
+      "bytes": 6366,
+      "sha256": "a90fac7e9dce88c9b2882fdf36267504e7702ad8b1c4d867136b677543c67deb"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_code/uk_alternative_partitions.py",
+      "bytes": 8216,
+      "sha256": "149fc142800e245a01b89f02dbee8dc88e0896f0c9064facfc3e13e89c8e40bb"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_results/brazzaville_aggregation_sweep/RESULTS.json",
+      "bytes": 12361,
+      "sha256": "93475abb19ff3b3a2330daa632d9a4a04a0ce8c18c96429187efb6e86558cac2"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_results/brazzaville_aggregation_sweep/product_rows.csv",
+      "bytes": 15357,
+      "sha256": "5acabc22bb13181d1f97dffd2c9e3458670bbb89f43a9b3fba4d4ad7b7c0d62b"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_results/brazzaville_conversion_perturbation/RESULTS.json",
+      "bytes": 2775,
+      "sha256": "ca7cd87a9adb3a535d5c8d44e8a722fc2a535ef30048ff398353f40d27d2c2a5"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_results/uk_alternative_partitions/RESULTS.json",
+      "bytes": 2952,
+      "sha256": "3244494530a1ca2536bbb83c242270aba526d16587a3d33cc025947ec25ed9d9"
     },
     {
       "path": "Restart TEM-FLOW.cmd",
@@ -500,8 +550,8 @@
     },
     {
       "path": "SOURCE_MANIFEST.json",
-      "bytes": 40443,
-      "sha256": "045f5ed47c7baee83a311fbb7fc0c469ec4a4a7f8b09003f30ca21a5ddecb973"
+      "bytes": 41843,
+      "sha256": "0290208bd68bef0d6c58c3c7b94ac5c14ae4b886cc82a5c0596bfb95511b4056"
     },
     {
       "path": "STRUCTURAL_REVISION.json",
@@ -1255,8 +1305,8 @@
     },
     {
       "path": "src/temflow/data/STRUCTURAL_INPUT_GUIDE.md",
-      "bytes": 6156,
-      "sha256": "0081bd2a6c3e6a57c16d7f6ad14eac1e54d0f3e142aa06c56aae304bd28aaf5f"
+      "bytes": 6160,
+      "sha256": "df33a1dfe46a9dad8e483a40a726bc88804a6f4882536356165fee92fe3f1087"
     },
     {
       "path": "src/temflow/data/TEMFLOW_DATED_RECORD_EXAMPLE.csv",
@@ -1645,8 +1695,8 @@
     },
     {
       "path": "tools/package_release.py",
-      "bytes": 7378,
-      "sha256": "4808679e88119cdc63af53f9c4e61e21e7e5ca03bd23302d9978e8aec0ac9480"
+      "bytes": 7499,
+      "sha256": "82a5fcafaa660f3c8635490699cc245b4991c02ceba26e1a144704cc4f302e25"
     },
     {
       "path": "tools/set_version.py",
