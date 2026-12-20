@@ -34,6 +34,8 @@ ANALYSES = {
     "uk_joint_calibration": ("uk_joint_calibration.py", "inputs", "recorded_results/decision"),
     "brazzaville_report_error": ("brazzaville_report_error.py", "inputs/brazzaville",
                                  "recorded_results/african_reporting"),
+    "brazzaville_breakdown_votes": ("brazzaville_breakdown_votes.py", "inputs/brazzaville",
+                                    "recorded_results/african_reporting"),
     # External-data validation (validation_protocol/VALIDATION_PROTOCOL.txt, locked before this code).
     "validation_fewsnet": ("validation_fewsnet.py", "inputs/validation", "recorded_results/decision"),
     "validation_faostat_mirror": ("validation_faostat_mirror.py", "inputs/validation",

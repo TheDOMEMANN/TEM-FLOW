@@ -1,0 +1,165 @@
+{
+  "title": "Threshold conclusions as weighted votes over reports (Brazzaville designs)",
+  "status": "Mathematical result checked on the retrospective Brazzaville comparison; not field validation",
+  "raw_sha256": "71b5e06c2af23ddc009df9281f33028d7dfc113578d6de02b4a4853d390287d1",
+  "relative_report_errors": [
+    0.0,
+    0.05,
+    0.1
+  ],
+  "thresholds": [
+    0.05,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "checks": {
+    "lemma_vs_lp_sets_per_case": 29,
+    "lp_solves": 77952,
+    "maximum_lp_closed_form_gap": 2.220446049250313e-16,
+    "surviving_sets_enumerated_per_case": 128,
+    "weighted_vote_equals_enumerated_support": true,
+    "greedy_equals_enumerated_breakdown": true,
+    "corollary_2_holds": true,
+    "error_0_reproduces_recorded_robust_counts": true,
+    "reproduces_report_error_analysis_at_5_and_10pct": true
+  },
+  "nested_counterexample": {
+    "markets": "a, b, c, d, y, z",
+    "shares": [
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.1,
+      0.1
+    ],
+    "reports": [
+      "P={a,b}",
+      "P1={a}",
+      "P2={b}",
+      "Q={c,d}",
+      "Q1={c}",
+      "Q2={d}"
+    ],
+    "conclusion": "y below 0.3",
+    "supporting_sets": 25,
+    "matches_and_of_two_regions": true,
+    "weighted_vote_impossible": true
+  },
+  "results": {
+    "error_0pct": {
+      "seven_individual_markets": {
+        "conclusions": 630,
+        "breakdown_distribution": {
+          "above_1": 121,
+          "below_1": 354,
+          "below_2": 151,
+          "below_3": 4
+        },
+        "survive_any_single_loss": {
+          "5pct": 0,
+          "10pct": 0,
+          "25pct": 36,
+          "50pct": 119
+        },
+        "paired_max_required_precision": null
+      },
+      "seven_paired_market_groups": {
+        "conclusions": 562,
+        "breakdown_distribution": {
+          "below_2": 466,
+          "below_3": 92,
+          "below_4": 4
+        },
+        "survive_any_single_loss": {
+          "5pct": 50,
+          "10pct": 108,
+          "25pct": 188,
+          "50pct": 216
+        },
+        "paired_max_required_precision": {
+          "25pct": 0.25,
+          "50pct": 0.5,
+          "10pct": 0.1,
+          "5pct": 0.05
+        }
+      }
+    },
+    "error_5pct": {
+      "seven_individual_markets": {
+        "conclusions": 591,
+        "breakdown_distribution": {
+          "above_1": 116,
+          "below_1": 353,
+          "below_2": 121,
+          "below_3": 1
+        },
+        "survive_any_single_loss": {
+          "5pct": 0,
+          "10pct": 0,
+          "25pct": 23,
+          "50pct": 99
+        },
+        "paired_max_required_precision": null
+      },
+      "seven_paired_market_groups": {
+        "conclusions": 550,
+        "breakdown_distribution": {
+          "below_1": 104,
+          "below_2": 364,
+          "below_3": 82
+        },
+        "survive_any_single_loss": {
+          "5pct": 0,
+          "10pct": 54,
+          "25pct": 178,
+          "50pct": 214
+        },
+        "paired_max_required_precision": {
+          "25pct": 0.25,
+          "50pct": 0.5,
+          "10pct": 0.1,
+          "5pct": 0.05
+        }
+      }
+    },
+    "error_10pct": {
+      "seven_individual_markets": {
+        "conclusions": 573,
+        "breakdown_distribution": {
+          "above_1": 110,
+          "below_1": 362,
+          "below_2": 101
+        },
+        "survive_any_single_loss": {
+          "5pct": 0,
+          "10pct": 0,
+          "25pct": 12,
+          "50pct": 89
+        },
+        "paired_max_required_precision": null
+      },
+      "seven_paired_market_groups": {
+        "conclusions": 538,
+        "breakdown_distribution": {
+          "below_1": 162,
+          "below_2": 312,
+          "below_3": 64
+        },
+        "survive_any_single_loss": {
+          "5pct": 0,
+          "10pct": 0,
+          "25pct": 164,
+          "50pct": 212
+        },
+        "paired_max_required_precision": {
+          "25pct": 0.25,
+          "50pct": 0.5,
+          "10pct": 0.1,
+          "5pct": 0.05
+        }
+      }
+    }
+  }
+}
