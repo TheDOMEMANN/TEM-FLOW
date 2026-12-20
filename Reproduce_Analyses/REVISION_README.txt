@@ -73,6 +73,14 @@ brazzaville_report_error
   against a closed form; widths and robust decisions for both designs. e = 0
   reproduces Table 2 and Table 3 exactly.
 
+brazzaville_breakdown_votes
+  Checks the Supplementary Methods proposition that each threshold conclusion
+  is a weighted vote over the reports: closed-form bounds against LP, the
+  supporting report sets against full enumeration of all 128 surviving sets,
+  the greedy breakdown number, and the paired precision condition
+  e < (t - r)/(1 - r), for e = 0, 5, 10%. e = 0 reproduces the recorded
+  robust-decision counts.
+
 EXTERNAL-DATA VALIDATION (protocol locked before analysis)
 validation_protocol/VALIDATION_PROTOCOL.txt (v1.0.0) and its SHA-256 lock were
 committed on 20 December 2026, before the code below existed and before any

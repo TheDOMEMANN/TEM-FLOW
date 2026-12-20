@@ -1,9 +1,10 @@
 {
   "scope": "Array revision analyses: code, recorded results and the inputs they read.",
   "files": {
-    "REVISION_README.txt": "75cca9cfb6d9cd6dfd059ccf14f86f7f6280f744c2e5dcd1ce502a272ac988f4",
-    "repeat_revision_analyses.py": "6f0b0e72d395fc584a14b377fbeb46cf595c0f134f8f02026d42392c0964c924",
+    "REVISION_README.txt": "2394ec1c23eb43404a04112679e4e12379cd6248a6b2ded5f2be07f2baefe12e",
+    "repeat_revision_analyses.py": "45ee506e92ee6802040ebed8035d8b706ae6f9a9992d1f6a57daaf827a90f862",
     "revision_code/brazzaville_aggregation_sweep.py": "c92c06993d54a2adad440647b1c33519cc8f51523a2264e7f53f8bf2b76ab731",
+    "revision_code/brazzaville_breakdown_votes.py": "8159e7cef106d308bb572f982016d7cded9812905c94ce205209fd6e1b2a9b92",
     "revision_code/brazzaville_conversion_perturbation.py": "a90fac7e9dce88c9b2882fdf36267504e7702ad8b1c4d867136b677543c67deb",
     "revision_code/brazzaville_report_error.py": "30c1574a57733aba9ea03000084aaa53830683188c051fe62a7af1f388925ae7",
     "revision_code/brazzaville_total_error.py": "dbbd8852a899ab82188b3b0699d9e7fe8292157ab01275eabf482f5bad65c0c9",
@@ -16,6 +17,8 @@
     "revision_code/validation_fewsnet.py": "83beff5f95f4f90e693783ab7f714f002e77210cb7fd5c3665f3e1bc663280e5",
     "revision_results/brazzaville_aggregation_sweep/product_rows.csv": "5acabc22bb13181d1f97dffd2c9e3458670bbb89f43a9b3fba4d4ad7b7c0d62b",
     "revision_results/brazzaville_aggregation_sweep/RESULTS.json": "93475abb19ff3b3a2330daa632d9a4a04a0ce8c18c96429187efb6e86558cac2",
+    "revision_results/brazzaville_breakdown_votes/breakdown_numbers.csv": "e9e957582ed6d03512a065db106077ce68a5a4dbe808c0502a3a2d67d7b03535",
+    "revision_results/brazzaville_breakdown_votes/RESULTS.json": "6907716d42965d036571d192f3e2e853971e34c055b34458d84a31f7f831c434",
     "revision_results/brazzaville_conversion_perturbation/RESULTS.json": "ca7cd87a9adb3a535d5c8d44e8a722fc2a535ef30048ff398353f40d27d2c2a5",
     "revision_results/brazzaville_report_error/RESULTS.json": "3552b58c4ba9834734136e60c60a5ab9517c180f5d8446af0dc23b08b7f17645",
     "revision_results/brazzaville_total_error/RESULTS.json": "7bde411a787d70089839edc0e76b05091add9f78cf322f426e4df3896774e767",
