@@ -1,0 +1,15 @@
+{
+    "created": "2022-08-25T18:55:49.974769",
+    "description": "",
+    "format": "JSON",
+    "download_url": "https://fdw.fews.net/api/tradeflowquantityvaluefacts/?dataset=1845&country=UG&fields=simple&format=json",
+    "id": "f0498b82-4659-40a8-af35-6a7df44cc3d5",
+    "last_modified": "2025-02-01T01:02:13.735468",
+    "metadata_modified": "2026-12-07T09:10:26.739229",
+    "microdata": false,
+    "dataset_id": "1abb13b3-7d40-4b07-8c12-2213f0b93c4f",
+    "resource_type": null,
+    "name": "Uganda Daily cross border trade data collected by FEWS NET since 2010.",
+    "mimetype": null,
+    "size": "0.0B"
+}

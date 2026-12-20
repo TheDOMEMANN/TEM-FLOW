@@ -73,6 +73,27 @@ brazzaville_report_error
   against a closed form; widths and robust decisions for both designs. e = 0
   reproduces Table 2 and Table 3 exactly.
 
+EXTERNAL-DATA VALIDATION (protocol locked before analysis)
+validation_protocol/VALIDATION_PROTOCOL.txt (v1.0.0) and its SHA-256 lock were
+committed on 20 December 2026, before the code below existed and before any
+outcome was computed. Inputs (CC BY) are in inputs/validation; see
+ATTRIBUTION_AND_LICENCE.txt there.
+
+validation_fewsnet  (protocol V1-V3)
+  FEWS NET cross-border trade records for flows involving Uganda, Malawi and
+  Tanzania. V1: total-variation intervals as in decision_analysis.py for
+  (direction, focal country, product) groups; fit 2019-2021, calibrate 2022,
+  test January 2023 - February 2025; three coverage measures and decisions at
+  5/10/25/50% fixed in advance. V2: monthly count of monitored crossings with
+  no record. V3: what the 2025 monitoring cut left for Uganda's exports.
+
+validation_faostat_mirror  (protocol V4)
+  FAOSTAT intra-African trade quantities, 2005-2023: the exporter's and the
+  importer's official records of the same flow. Relative disagreement q =
+  |M/X - 1|; allowance e90 calibrated on 2005-2016 and its coverage tested on
+  2017-2023. faostat_extract_africa.py rebuilds the shipped subset from the
+  FAOSTAT bulk file.
+
 independent_lp_check (tools/revision_checks/independent_lp_check.py)
   Compares the structural kernel's prospective widths with a direct
   paired-allocation linear program on 300 random trees (seed fixed), every

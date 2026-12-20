@@ -34,11 +34,20 @@ ANALYSES = {
     "uk_joint_calibration": ("uk_joint_calibration.py", "inputs", "recorded_results/decision"),
     "brazzaville_report_error": ("brazzaville_report_error.py", "inputs/brazzaville",
                                  "recorded_results/african_reporting"),
+    # External-data validation (validation_protocol/VALIDATION_PROTOCOL.txt, locked before this code).
+    "validation_fewsnet": ("validation_fewsnet.py", "inputs/validation", "recorded_results/decision"),
+    "validation_faostat_mirror": ("validation_faostat_mirror.py", "inputs/validation",
+                                  "recorded_results/african_reporting"),
 }
 # The kernel check lives with the source (tools/revision_checks) and reads src/temflow.
 LP_CHECK = "independent_lp_check"
 LP_TREES = 300
 TRACKED_INPUTS = ["inputs/cattle-movements-to-slaughterhouses-during-2010.csv",
+                  "inputs/validation/fewsnet_uganda_xbt.csv.gz", "inputs/validation/fewsnet_malawi_xbt.csv.gz",
+                  "inputs/validation/fewsnet_tanzania_xbt.json.gz",
+                  "inputs/validation/faostat_dtm_africa_intra_quantity.csv.gz",
+                  "inputs/validation/ATTRIBUTION_AND_LICENCE.txt",
+                  "validation_protocol/VALIDATION_PROTOCOL.txt", "validation_protocol/VALIDATION_PROTOCOL_LOCK.json",
                   "inputs/brazzaville/dt_produce_flows_retail_market.csv",
                   "code/african_reporting.py", "code/production_compositional.py", "code/production_tree.py",
                   "recorded_results/decision/RESULTS.json",

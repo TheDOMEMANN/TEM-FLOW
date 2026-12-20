@@ -1,0 +1,23 @@
+{
+  "protocol": "VALIDATION_PROTOCOL.txt",
+  "version": "1.0.0",
+  "fixed": "2026-12-20",
+  "protocol_sha256": "5c0aba38f21b78c166256e1c52cd7ede03db81b9e93dfad274473aa83c6fd3f5",
+  "inputs_content_sha256": {
+    "faostat_dtm_africa_intra_quantity.csv.gz": "dd5d5fd202713c2f05d53776e020ff0f11c702abba934e728c133497ad88f30c",
+    "fewsnet_malawi_xbt.csv.gz": "e8279f44bfa2be41625279d920008a38f219902b34945bd8e7f1796c249fd4fc",
+    "fewsnet_tanzania_xbt.json.gz": "f168a3852b68d201bcf687dc0b806f2f491e8e2d5f5a5bc9e131bd98d504795c",
+    "fewsnet_uganda_xbt.csv.gz": "f93a97903154567c33a89d31d9a300347da4752e43157ccabc50451677da2636"
+  },
+  "inputs_file_sha256": {
+    "ATTRIBUTION_AND_LICENCE.txt": "afdd15c0c6de333c3e94cf36fb715e460ddab714c29924fa7c0003d99c8afa6d",
+    "faostat_dtm_africa_intra_quantity.csv.gz": "cdfd99f6f69aeb60a900f79c4a062fba9c771c83411365ebe9f4a280f6ef0449",
+    "fewsnet_malawi_xbt.csv.gz": "bf07bf8438a4e5baa68038cfbe551e19a512552b97b7f3f58e004bd29cf2fc55",
+    "fewsnet_tanzania_xbt.json.gz": "9e20c6d57c0cd1b2bb01bc5be8b0b459fb8839980034addb6b4ff87910b7c61d",
+    "fewsnet_uganda_xbt.csv.gz": "7c01b24992a7e4eccd907c07f775655755dc0b1a1fb223b05639c22d1c63079c",
+    "hdx_metadata_malawi.json": "b2c8e7b158cfba4bbc5dda53156621ace6ec28ef688d24ec247223e00c3b6877",
+    "hdx_metadata_uganda.json": "d0431b25f60a3147bd157ee2ce5262cf56b3f7ab03aa0cf8e8e1ff6e91987c26"
+  },
+  "faostat_bulk_zip_sha256": "edf36ebefc487862077deb44d421a784facb647cf38a5002a0f98ad9cbbdd90e",
+  "note": "Committed before any validation outcome was computed; analysis code follows in a later commit."
+}

@@ -1,0 +1,127 @@
+TEM-FLOW EXTERNAL-DATA VALIDATION PROTOCOL
+Version 1.0.0, fixed 20 December 2026 (UTC+03:00), before any outcome below was computed.
+Author: Kibru Teshome Zeleke. Manuscript ARRAY-D-26-06723 (revision).
+
+PURPOSE
+Reviewer 1 (points 6 and 10) asked for evidence beyond simulated losses and
+survey-derived quantities; Reviewer 2 (points 5, 8 and 9) asked that the
+timeline be visible, that the three coverage measures be kept apart, and that
+post-hoc threshold choices be avoided. This protocol fixes, before outcomes are
+seen, four analyses on public African commodity-flow records that were not
+used in the original submission.
+
+WHAT WAS INSPECTED BEFORE THIS PROTOCOL WAS FIXED
+Column names and codes; record counts by reporting country, crossing, product,
+year and collection status; which crossings published data in which months;
+the number of group-months that would be evaluable under each split and
+eligibility rule; and the number of FAOSTAT exporter/importer pairs with both
+records present, by flag, year and item. No interval, coverage, width,
+discrepancy, allowance or threshold-decision outcome was computed on these data
+before this protocol and its lock file were committed.
+
+DATA (all CC BY; shipped in inputs/validation; SHA-256 of decompressed content)
+D1 FEWS NET cross-border trade (XBT), flows involving Uganda. HDX dataset
+   1abb13b3-7d40-4b07-8c12-2213f0b93c4f ("Uganda Daily FEWS NET Cross Border
+   Trade Data"), CSV resource, downloaded 20 Dec 2026 22:28.
+   fewsnet_uganda_xbt.csv.gz -> f93a97903154567c33a89d31d9a300347da4752e43157ccabc50451677da2636
+D2 FEWS NET XBT, flows involving Malawi. HDX dataset
+   a1e47cc4-e676-4ef4-bd6c-91f1772576b6 ("Malawi Monthly FEWS NET Cross Border
+   Trade Data"), CSV resource, downloaded 20 Dec 2026 22:52.
+   fewsnet_malawi_xbt.csv.gz -> e8279f44bfa2be41625279d920008a38f219902b34945bd8e7f1796c249fd4fc
+D3 FEWS NET XBT, flows involving Tanzania. Same FEWS NET database query as the
+   HDX Tanzania resource (dataset=1845&country=TZ, JSON), fetched 20 Dec 2026
+   23:31 because the HDX CSV export failed.
+   fewsnet_tanzania_xbt.json.gz -> f168a3852b68d201bcf687dc0b806f2f491e8e2d5f5a5bc9e131bd98d504795c
+D4 FAOSTAT Detailed Trade Matrix, intra-African import and export quantities
+   (elements 5610, 5910) with flags, extracted by
+   revision_code/faostat_extract_africa.py from the bulk file
+   (zip SHA-256 edf36ebefc487862077deb44d421a784facb647cf38a5002a0f98ad9cbbdd90e,
+   downloaded 20 Dec 2026 23:30).
+   faostat_dtm_africa_intra_quantity.csv.gz -> dd5d5fd202713c2f05d53776e020ff0f11c702abba934e728c133497ad88f30c
+The FEWS NET downloads query a live database; later downloads may differ.
+These files, not later downloads, are the data of record.
+
+COMMON FEWS NET PREPARATION (D1-D3)
+- Pool D1-D3 and keep one row per (dataseries, period_date). A series-month
+  whose value or collection status differs between files is excluded.
+- Keep TradeFlowQuantity rows with common_unit "kg"; exclude flow_type
+  "Transit". Quantity = common_unit_quantity (kg).
+- Lane = reporting country + border point + source country + destination
+  country. A lane is active in a month if it has at least one Published row.
+- Collection status "No Data" (any status other than Published) means not
+  recorded, not zero.
+- Months are calendar months of period_date.
+
+V1  OUT-OF-SAMPLE INTERVAL TEST (primary; mirrors the UK analysis)
+Groups. Outbound (primary): focal country = source; partners = destination
+  countries. Inbound (secondary): focal country = destination; partners =
+  source countries. A group is (direction, focal country, product).
+Split. Fit January 2019 - December 2021; calibration January - December 2022;
+  test January 2023 - February 2025.
+Eligibility. A group needs positive fit-period kg to at least two partners.
+  Anchor = partner with the largest fit-period kg (ties: alphabetical); named
+  partners = other partners with positive fit kg; one UNRESOLVED partner
+  collects any other partner. Fit shares p over named + UNRESOLVED as in
+  decision_analysis.py (UNRESOLVED share 0 unless the group has no named mass).
+Evaluable month. A calibration or test month is evaluable for a group when
+  every lane that carried the group's product in the fit period is active
+  that month and the group total N > 0. Within an active lane, a product with
+  no Published row contributes 0 (primary rule). Sensitivity: the strict rule
+  requiring a Published row for the product on every such lane.
+Intervals. R = N - anchor kg. Total-variation radius = calibration-month
+  quantile of sum|y/R - p|/2 (rule sorted(a)[min(n, ceil(0.9(n+1))) - 1]),
+  one radius per direction, pooled over groups; calibrated box radius from
+  max|y/R - p| likewise. Intervals and the UNRESOLVED handling exactly as in
+  decision_analysis.py; every TV interval is checked against the unchanged
+  production_compositional.py kernel.
+Outcomes (test months, outbound and inbound reported separately):
+  positive-flow coverage; all-compartment coverage; coordinate-wise joint
+  coverage; full-set coverage (sum|y/R - p|/2 <= radius) with a Wilson 95%
+  interval; median positive width over R; threshold decisions at 5, 10, 25
+  and 50% of N (resolved, wrong), as in decision_analysis.py, selection "all".
+Reading rule. The calibration targets 90% full-set coverage. The result is
+  reported whether or not 0.90 lies inside the Wilson interval; no other
+  pass/fail threshold is set. Thresholds 5/10/25/50% are fixed here, before
+  outcomes, so the threshold results are a blind test, unlike the UK ones.
+
+V2  OBSERVED RECORD LOSS (descriptive)
+For each (direction, focal country) with at least one eligible V1 group, the
+fit-period lane set is the union of the eligible groups' fit lanes. For each
+month January 2019 - February 2025, count the lanes in that set that are not
+active. Report the distribution (0, 1, 2, 3 or more) and the share of months in
+which at most one lane is lost, i.e. within the single-loss budget used for the
+Brazzaville comparison. Report each lane's inactive share. Repeat for the
+Malawi crossing panel May 2018 - December 2024 (lanes reported by Malawi).
+
+V3  MONITORING CUT (descriptive)
+For Uganda outbound flows, lanes active in at least one month March 2025 -
+October 2026 are "retained". Report the share of Uganda's January 2023 -
+February 2025 outbound kg carried by retained lanes, the destinations with no
+retained lane, and state the accounting consequence: without an independent
+total, destination shares after the cut are not bounded by the records.
+
+V4  RECORDING PRECISION FROM MIRROR RECORDS (FAOSTAT, D4)
+Pairs. (exporter E, importer I, item, year) with E's export quantity to I (X)
+  and I's import quantity from E (M), both in tonnes, both > 0 and both flagged
+  "A" (official). Years 2005-2023 (2024 incomplete).
+Discrepancy. q = |M/X - 1|: the relative allowance e that a report X needs for
+  the second reading M to lie in [(1 - e)X, (1 + e)X].
+Calibration years 2005-2016; test years 2017-2023. e90 = calibration quantile
+  of q by the rule above.
+Outcomes: e90; test coverage of [(1 - e90)X, (1 + e90)X]; median q; share of
+  pairs with q <= 0.05 and q <= 0.10 (the allowances used in Section 3.7);
+  the same with M as the report (q' = |X/M - 1|); tonnage-weighted versions;
+  all for (a) all items and (b) staples: Maize (corn); Flour of maize; Rice;
+  Rice, milled; Rice, broken; Husked rice; Wheat; Wheat and meslin flour;
+  Sorghum; Millet; Beans, dry; Cow peas, dry; Pigeon peas, dry; Groundnuts,
+  shelled; Cassava, dry; Flour of cassava; Refined sugar; Raw cane or beet
+  sugar (centrifugal only). Secondary: staples with X >= 1,000 t.
+Link to Section 3.7. The Brazzaville report-error analysis is re-run with the
+  staple e90 (if e90 < 1) and its robust counts reported. Mirror gaps mix
+  recording error with timing, transit and re-export; q is a measure of
+  disagreement between official records, not of error against physical flows.
+
+REPORTING
+All four analyses are reported in the manuscript or Supplementary Information
+in full, whatever they show. Any deviation from this protocol is listed with
+its reason in the results file and the manuscript.
