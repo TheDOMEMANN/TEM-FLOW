@@ -31,6 +31,9 @@ ANALYSES = {
     "uk_threshold_sweep": ("uk_threshold_sweep.py", "inputs", "recorded_results/decision"),
     "brazzaville_total_error": ("brazzaville_total_error.py", "inputs/brazzaville",
                                 "recorded_results/african_reporting"),
+    "uk_joint_calibration": ("uk_joint_calibration.py", "inputs", "recorded_results/decision"),
+    "brazzaville_report_error": ("brazzaville_report_error.py", "inputs/brazzaville",
+                                 "recorded_results/african_reporting"),
 }
 # The kernel check lives with the source (tools/revision_checks) and reads src/temflow.
 LP_CHECK = "independent_lp_check"

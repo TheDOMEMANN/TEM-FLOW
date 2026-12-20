@@ -59,6 +59,20 @@ brazzaville_total_error
   closed form; widths and robust decisions for both designs. delta = 0
   reproduces Table 2 and Table 3 exactly.
 
+uk_joint_calibration
+  Repeats the original UK split with the total-variation calibration level
+  raised from 90% to 92.5, 95, 97.5 and 99%, and reports full-set coverage,
+  positive-flow coverage, median width and resolution at 5/10/25/50%. The 90%
+  level reproduces the recorded decision results. A test-scaled reference
+  (the smallest common radius scaling giving 90% full-set coverage in the test
+  months) is reported descriptively; it uses test outcomes and is not a rule.
+
+brazzaville_report_error
+  Each retained report may be off by +/-e of its value (0, 5%, 10%) while the
+  archived total stays exact. Bounds by linear programming, each checked
+  against a closed form; widths and robust decisions for both designs. e = 0
+  reproduces Table 2 and Table 3 exactly.
+
 independent_lp_check (tools/revision_checks/independent_lp_check.py)
   Compares the structural kernel's prospective widths with a direct
   paired-allocation linear program on 300 random trees (seed fixed), every

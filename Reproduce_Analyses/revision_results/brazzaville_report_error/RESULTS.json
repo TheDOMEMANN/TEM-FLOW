@@ -1,0 +1,108 @@
+{
+  "title": "Brazzaville reporting comparison with error allowances on the reports",
+  "status": "Retrospective scenario evaluation; not independent field validation",
+  "raw_sha256": "71b5e06c2af23ddc009df9281f33028d7dfc113578d6de02b4a4853d390287d1",
+  "relative_report_errors": [
+    0.0,
+    0.05,
+    0.1
+  ],
+  "thresholds": [
+    0.05,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "model": "Each surviving report within +/-e of its value (relative); archived sample total exact.",
+  "error_0_reproduces_submitted_tables": true,
+  "results": {
+    "error_0pct": {
+      "seven_individual_markets": {
+        "worst_single_loss_mean_width_median": 0.33986274932902494,
+        "worst_single_loss_mean_width_range": [
+          0.2644911169616527,
+          0.47104491085533745
+        ],
+        "robust_resolved": {
+          "5pct": 0,
+          "10pct": 0,
+          "25pct": 36,
+          "50pct": 119
+        }
+      },
+      "seven_paired_market_groups": {
+        "worst_single_loss_mean_width_median": 0.14285714285714285,
+        "worst_single_loss_mean_width_range": [
+          0.14285714285714285,
+          0.14285714285714288
+        ],
+        "robust_resolved": {
+          "5pct": 50,
+          "10pct": 108,
+          "25pct": 188,
+          "50pct": 216
+        }
+      }
+    },
+    "error_5pct": {
+      "seven_individual_markets": {
+        "worst_single_loss_mean_width_median": 0.35433561321024654,
+        "worst_single_loss_mean_width_range": [
+          0.2836747078658351,
+          0.4773188896411645
+        ],
+        "robust_resolved": {
+          "5pct": 0,
+          "10pct": 0,
+          "25pct": 23,
+          "50pct": 99
+        }
+      },
+      "seven_paired_market_groups": {
+        "worst_single_loss_mean_width_median": 0.15672803750462116,
+        "worst_single_loss_mean_width_range": [
+          0.1560084721970731,
+          0.1569160798776163
+        ],
+        "robust_resolved": {
+          "5pct": 0,
+          "10pct": 54,
+          "25pct": 178,
+          "50pct": 214
+        }
+      }
+    },
+    "error_10pct": {
+      "seven_individual_markets": {
+        "worst_single_loss_mean_width_median": 0.36880847709146813,
+        "worst_single_loss_mean_width_range": [
+          0.30285829877001763,
+          0.48359286842699156
+        ],
+        "robust_resolved": {
+          "5pct": 0,
+          "10pct": 0,
+          "25pct": 12,
+          "50pct": 89
+        }
+      },
+      "seven_paired_market_groups": {
+        "worst_single_loss_mean_width_median": 0.17057865442419143,
+        "worst_single_loss_mean_width_range": [
+          0.16915980153700333,
+          0.1709750168980897
+        ],
+        "robust_resolved": {
+          "5pct": 0,
+          "10pct": 0,
+          "25pct": 164,
+          "50pct": 212
+        }
+      }
+    }
+  },
+  "validation": {
+    "lp_solves": 21504,
+    "maximum_lp_closed_form_gap": 2.7755575615628914e-16
+  }
+}
