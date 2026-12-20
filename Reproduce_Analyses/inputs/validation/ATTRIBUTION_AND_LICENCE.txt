@@ -1,0 +1,25 @@
+External validation inputs (Array revision, December 2026)
+
+fewsnet_uganda_xbt.csv.gz, fewsnet_malawi_xbt.csv.gz, fewsnet_tanzania_xbt.json.gz
+  Famine Early Warning Systems Network (FEWS NET). Cross Border Trade (XBT)
+  data, flows involving Uganda, Malawi and Tanzania. Distributed through the
+  Humanitarian Data Exchange (HDX):
+    Uganda Daily FEWS NET Cross Border Trade Data,
+      https://data.humdata.org/dataset/1abb13b3-7d40-4b07-8c12-2213f0b93c4f
+    Malawi Monthly FEWS NET Cross Border Trade Data,
+      https://data.humdata.org/dataset/a1e47cc4-e676-4ef4-bd6c-91f1772576b6
+    Tanzania Daily FEWS NET Cross Border Trade Data,
+      https://data.humdata.org/dataset/daily_cross_border_trade_for_united_republic_of_tanzania_6824
+      (fetched from the same FEWS NET query as JSON; the HDX CSV export failed)
+  Licence: Creative Commons Attribution International (CC BY). Files are the
+  downloads of 20 December 2026, gzip-compressed without other change.
+  hdx_metadata_*.json are the HDX resource metadata files.
+
+faostat_dtm_africa_intra_quantity.csv.gz
+  FAO. Detailed trade matrix (FAOSTAT). Intra-African import and export
+  quantities, extracted from the bulk file of 20 December 2026 by
+  revision_code/faostat_extract_africa.py. Licence CC BY 4.0
+  (FAO Statistical Database Terms of Use, https://www.fao.org/contact-us/terms/db-terms-of-use).
+
+No other change has been made to these data. See
+validation_protocol/VALIDATION_PROTOCOL.txt for their use.

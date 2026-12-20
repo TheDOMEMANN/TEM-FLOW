@@ -1,0 +1,15 @@
+{
+    "created": "2022-08-25T18:53:11.790573",
+    "description": "",
+    "format": "JSON",
+    "download_url": "https://fdw.fews.net/api/tradeflowquantityvaluefacts/?dataset=1845&country=MW&fields=simple&format=json",
+    "id": "b34e085d-76f2-4022-97cb-981b60fa12a7",
+    "last_modified": "2025-02-16T01:02:16.789088",
+    "metadata_modified": "2026-12-07T11:15:19.338423",
+    "microdata": false,
+    "dataset_id": "a1e47cc4-e676-4ef4-bd6c-91f1772576b6",
+    "resource_type": null,
+    "name": "Malawi Monthly cross border trade data collected by FEWS NET since 2005.",
+    "mimetype": null,
+    "size": "0.0B"
+}
