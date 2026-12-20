@@ -1,0 +1,12 @@
+{
+  "seed": 2026121301,
+  "trees": 300,
+  "max_budget": 2,
+  "terminal_budget_cases": 2490,
+  "max_abs_difference": 0.0,
+  "mutated_kernel_disagreements": {
+    "error_not_doubled": 1201,
+    "budget_split_skipped": 646
+  },
+  "pass": true
+}

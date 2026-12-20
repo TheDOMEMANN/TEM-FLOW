@@ -1,3 +1,13 @@
+# Dated source revision December 2026 (Array major revision)
+
+Software version remains 1.0.0. The structural kernel is unchanged; scripts for the revision's sensitivity analyses have been added.
+
+- The packaged copy of STRUCTURAL_INPUT_GUIDE.md now matches docs/ ("structural calculation"); the two source-distribution tests pass.
+- Reproduce_Analyses/revision_code adds the alternative UK month partitions, the Brazzaville conversion-factor perturbation and the Brazzaville aggregation sweep. Recorded outputs are in revision_results, hashed in REVISION_MANIFEST.json, and repeated by repeat_revision_analyses.py.
+- The aggregation sweep fixes a market alone in its group at its value; an earlier local version reported 7.14% instead of 0% for 14 single-market reports.
+- Also added: the UK threshold sweep (1-80%), the Brazzaville error-on-total scenario (delta 0, 5, 10%) and tools/revision_checks/independent_lp_check.py, an independent LP check of the kernel's prospective widths on 300 random trees with mutation detection.
+- repeat_analyses.py and all files under recorded_results are byte-identical to the 5 October 2026 revision.
+
 # Dated source revision 5 October 2026
 
 Software version remains 1.0.0. The Brazzaville retrospective reporting comparison, UK decision comparison and structure-aware timing comparison are supplied with licensed inputs and a portable reproduction runner. Current documentation, public/private data descriptions, map calculation label and release builder are synchronized. Structural mathematics and the original v1.0.0 tag are unchanged.

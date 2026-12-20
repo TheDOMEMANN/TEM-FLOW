@@ -1,0 +1,101 @@
+{
+  "title": "Brazzaville conversion-factor perturbation",
+  "status": "Retrospective scenario evaluation; not independent field validation",
+  "raw_sha256": "71b5e06c2af23ddc009df9281f33028d7dfc113578d6de02b4a4853d390287d1",
+  "products": [
+    "Amarante",
+    "Aubergine violette",
+    "Baselle",
+    "Carotte",
+    "Chou pomme",
+    "Ciboule",
+    "Concombre",
+    "Courgette",
+    "Grande morelle",
+    "Haricot vert",
+    "Laitue",
+    "Morelle amere",
+    "Oseille de guinee",
+    "Piment",
+    "Poivron",
+    "Tomate"
+  ],
+  "markets": [
+    "Bifouiti",
+    "Bourreau",
+    "Commission",
+    "Kintele",
+    "Madibou",
+    "Mikalou",
+    "Mokoundzi-ngouaka",
+    "Moungali",
+    "Ouenze",
+    "Plateaux des 15 ans",
+    "Poto-poto",
+    "Talangai",
+    "Texaco",
+    "Total"
+  ],
+  "perturbation": "Independent multiplicative factor per (product, market), uniform on [1-s, 1+s], shared by Rainy and Dry seasons; designs and bounds from african_reporting.py.",
+  "random_generator": "numpy.random.default_rng (PCG64)",
+  "seed": 0,
+  "draws_per_level": 200,
+  "baseline": {
+    "individual_worst_loss_median": 0.33986274932902494,
+    "individual_worst_loss_range": [
+      0.26449111696165256,
+      0.4710449108553374
+    ],
+    "paired_worst_loss_median": 0.14285714285714285,
+    "matches_recorded_table_3": true
+  },
+  "levels": {
+    "10pct": {
+      "individual_worst_loss_median_of_medians": 0.34224170168697904,
+      "individual_worst_loss_median_5_95": [
+        0.3353308192542982,
+        0.34759832767895066
+      ],
+      "paired_worst_loss_median_min_max": [
+        0.14285714285714285,
+        0.14285714285714285
+      ],
+      "paired_max_deviation_from_2_over_14": 0.0
+    },
+    "20pct": {
+      "individual_worst_loss_median_of_medians": 0.3429632287925814,
+      "individual_worst_loss_median_5_95": [
+        0.33121333180950746,
+        0.3572689726563901
+      ],
+      "paired_worst_loss_median_min_max": [
+        0.14285714285714285,
+        0.14285714285714285
+      ],
+      "paired_max_deviation_from_2_over_14": 0.0
+    }
+  },
+  "survey_weights": {
+    "retail_file_columns": [
+      "season",
+      "code_obs",
+      "type_marche",
+      "nom_marche",
+      "fonction_enquete",
+      "sexe_enquete",
+      "type_loc",
+      "type_produit",
+      "origine_produit_site",
+      "origine_produit_region",
+      "type_lieu_achat",
+      "nom_lieu_achat",
+      "type_fournisseur",
+      "depense_achat_f_cfa",
+      "unite_de_transaction",
+      "prix_moyen_kg",
+      "volume_kg"
+    ],
+    "weight_column_present": false,
+    "note": "The retail file has no sampling-weight column; volumes are unweighted sums of trader records."
+  }
+}
