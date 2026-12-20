@@ -1,5 +1,5 @@
 TEM-FLOW EXTERNAL-DATA VALIDATION PROTOCOL
-Version 1.0.0, fixed 21 December 2026 (Africa/Addis_Ababa), before any outcome below was computed.
+Version 1.0.0, fixed 20 December 2026 (UTC+03:00), before any outcome below was computed.
 Author: Kibru Teshome Zeleke. Manuscript ARRAY-D-26-06723 (revision).
 
 PURPOSE

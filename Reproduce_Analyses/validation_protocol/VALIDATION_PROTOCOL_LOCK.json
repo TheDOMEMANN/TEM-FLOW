@@ -1,8 +1,8 @@
 {
   "protocol": "VALIDATION_PROTOCOL.txt",
   "version": "1.0.0",
-  "fixed": "2026-12-21",
-  "protocol_sha256": "aa7fe9f11a79cee5c2b7e2506e7fcf3f2daadcb129ca0698dce69eb92c6b64f8",
+  "fixed": "2026-12-20",
+  "protocol_sha256": "5c0aba38f21b78c166256e1c52cd7ede03db81b9e93dfad274473aa83c6fd3f5",
   "inputs_content_sha256": {
     "faostat_dtm_africa_intra_quantity.csv.gz": "dd5d5fd202713c2f05d53776e020ff0f11c702abba934e728c133497ad88f30c",
     "fewsnet_malawi_xbt.csv.gz": "e8279f44bfa2be41625279d920008a38f219902b34945bd8e7f1796c249fd4fc",
