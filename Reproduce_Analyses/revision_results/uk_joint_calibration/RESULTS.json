@@ -1,0 +1,292 @@
+{
+  "title": "UK total-variation sets: calibration level and joint (full-set) coverage",
+  "status": "Retrospective sensitivity analysis; original month split",
+  "raw_sha256": "23584327dde9a6f6e59efe1281204cdaf5b9f6a3c69aed9233e43c0c7c163875",
+  "method": "Radius = calibration-month quantile of the full-set (total-variation) score at each level; intervals and thresholds as in decision_analysis.py",
+  "level_90_matches_recorded_decision_results": true,
+  "levels": [
+    {
+      "calibration_level": 0.9,
+      "tv_radius": {
+        "direct": 0.3333333333333333,
+        "indirect": 0.48609964216900625
+      },
+      "full_set_cases": 534,
+      "full_set_coverage": 0.8745318352059925,
+      "positive_compartments": 6430,
+      "positive_coverage": 0.995334370139969,
+      "median_positive_width_over_remainder": 0.48798734563831836,
+      "decisions": [
+        {
+          "threshold": 0.05,
+          "cases": 9859,
+          "resolved": 173,
+          "resolved_fraction": 0.017547418602292322,
+          "above": 170,
+          "wrong": 4
+        },
+        {
+          "threshold": 0.1,
+          "cases": 9859,
+          "resolved": 127,
+          "resolved_fraction": 0.012881630997058526,
+          "above": 124,
+          "wrong": 3
+        },
+        {
+          "threshold": 0.25,
+          "cases": 9859,
+          "resolved": 1714,
+          "resolved_fraction": 0.1738513033776245,
+          "above": 49,
+          "wrong": 4
+        },
+        {
+          "threshold": 0.5,
+          "cases": 9859,
+          "resolved": 8390,
+          "resolved_fraction": 0.850999087128512,
+          "above": 10,
+          "wrong": 10
+        }
+      ],
+      "production_kernel_max_gap": 0.0
+    },
+    {
+      "calibration_level": 0.925,
+      "tv_radius": {
+        "direct": 0.37259615384615385,
+        "indirect": 0.5537190082644629
+      },
+      "full_set_cases": 534,
+      "full_set_coverage": 0.9176029962546817,
+      "positive_compartments": 6430,
+      "positive_coverage": 0.9965785381026439,
+      "median_positive_width_over_remainder": 0.5550253439927451,
+      "decisions": [
+        {
+          "threshold": 0.05,
+          "cases": 9859,
+          "resolved": 143,
+          "resolved_fraction": 0.014504513642357237,
+          "above": 140,
+          "wrong": 1
+        },
+        {
+          "threshold": 0.1,
+          "cases": 9859,
+          "resolved": 108,
+          "resolved_fraction": 0.010954457855766304,
+          "above": 105,
+          "wrong": 3
+        },
+        {
+          "threshold": 0.25,
+          "cases": 9859,
+          "resolved": 1104,
+          "resolved_fraction": 0.11197890252561112,
+          "above": 44,
+          "wrong": 3
+        },
+        {
+          "threshold": 0.5,
+          "cases": 9859,
+          "resolved": 6454,
+          "resolved_fraction": 0.6546302870473679,
+          "above": 10,
+          "wrong": 7
+        }
+      ],
+      "production_kernel_max_gap": 0.0
+    },
+    {
+      "calibration_level": 0.95,
+      "tv_radius": {
+        "direct": 0.40579710144927533,
+        "indirect": 0.6153846153846154
+      },
+      "full_set_cases": 534,
+      "full_set_coverage": 0.9438202247191011,
+      "positive_compartments": 6430,
+      "positive_coverage": 0.9978227060653189,
+      "median_positive_width_over_remainder": 0.6161784236799122,
+      "decisions": [
+        {
+          "threshold": 0.05,
+          "cases": 9859,
+          "resolved": 123,
+          "resolved_fraction": 0.012475910335733847,
+          "above": 120,
+          "wrong": 1
+        },
+        {
+          "threshold": 0.1,
+          "cases": 9859,
+          "resolved": 92,
+          "resolved_fraction": 0.009331575210467593,
+          "above": 89,
+          "wrong": 1
+        },
+        {
+          "threshold": 0.25,
+          "cases": 9859,
+          "resolved": 596,
+          "resolved_fraction": 0.06045237853737702,
+          "above": 38,
+          "wrong": 3
+        },
+        {
+          "threshold": 0.5,
+          "cases": 9859,
+          "resolved": 5676,
+          "resolved_fraction": 0.575717618419718,
+          "above": 10,
+          "wrong": 6
+        }
+      ],
+      "production_kernel_max_gap": 0.0
+    },
+    {
+      "calibration_level": 0.975,
+      "tv_radius": {
+        "direct": 0.49843977532764716,
+        "indirect": 0.8677685950413223
+      },
+      "full_set_cases": 534,
+      "full_set_coverage": 0.9644194756554307,
+      "positive_compartments": 6430,
+      "positive_coverage": 0.9986003110419907,
+      "median_positive_width_over_remainder": 0.8677685950413223,
+      "decisions": [
+        {
+          "threshold": 0.05,
+          "cases": 9859,
+          "resolved": 83,
+          "resolved_fraction": 0.008418703722487068,
+          "above": 80,
+          "wrong": 0
+        },
+        {
+          "threshold": 0.1,
+          "cases": 9859,
+          "resolved": 58,
+          "resolved_fraction": 0.00588294958920783,
+          "above": 55,
+          "wrong": 1
+        },
+        {
+          "threshold": 0.25,
+          "cases": 9859,
+          "resolved": 142,
+          "resolved_fraction": 0.014403083477026067,
+          "above": 30,
+          "wrong": 2
+        },
+        {
+          "threshold": 0.5,
+          "cases": 9859,
+          "resolved": 4317,
+          "resolved_fraction": 0.43787402373465867,
+          "above": 6,
+          "wrong": 5
+        }
+      ],
+      "production_kernel_max_gap": 0.0
+    },
+    {
+      "calibration_level": 0.99,
+      "tv_radius": {
+        "direct": 0.77727347747153,
+        "indirect": 1.0
+      },
+      "full_set_cases": 534,
+      "full_set_coverage": 0.9962546816479401,
+      "positive_compartments": 6430,
+      "positive_coverage": 0.9993779160186625,
+      "median_positive_width_over_remainder": 1.0,
+      "decisions": [
+        {
+          "threshold": 0.05,
+          "cases": 9859,
+          "resolved": 28,
+          "resolved_fraction": 0.002840044629272746,
+          "above": 25,
+          "wrong": 0
+        },
+        {
+          "threshold": 0.1,
+          "cases": 9859,
+          "resolved": 14,
+          "resolved_fraction": 0.001420022314636373,
+          "above": 11,
+          "wrong": 1
+        },
+        {
+          "threshold": 0.25,
+          "cases": 9859,
+          "resolved": 6,
+          "resolved_fraction": 0.0006085809919870169,
+          "above": 3,
+          "wrong": 0
+        },
+        {
+          "threshold": 0.5,
+          "cases": 9859,
+          "resolved": 975,
+          "resolved_fraction": 0.09889441119789025,
+          "above": 2,
+          "wrong": 0
+        }
+      ],
+      "production_kernel_max_gap": 0.0
+    }
+  ],
+  "test_scaled_reference": {
+    "note": "Smallest common scaling of the 90% radii giving 90% full-set coverage in the test months. Uses test outcomes; descriptive only, not a calibration rule.",
+    "scale": 1.095387624833699,
+    "tv_radius": {
+      "direct": 0.36512920827789963,
+      "indirect": 0.5324675324680187
+    },
+    "full_set_cases": 534,
+    "full_set_coverage": 0.900749063670412,
+    "positive_compartments": 6430,
+    "positive_coverage": 0.9965785381026439,
+    "median_positive_width_over_remainder": 0.533999113689872,
+    "decisions": [
+      {
+        "threshold": 0.05,
+        "cases": 9859,
+        "resolved": 146,
+        "resolved_fraction": 0.014808804138350746,
+        "above": 143,
+        "wrong": 1
+      },
+      {
+        "threshold": 0.1,
+        "cases": 9859,
+        "resolved": 109,
+        "resolved_fraction": 0.011055888021097474,
+        "above": 106,
+        "wrong": 3
+      },
+      {
+        "threshold": 0.25,
+        "cases": 9859,
+        "resolved": 1186,
+        "resolved_fraction": 0.12029617608276702,
+        "above": 47,
+        "wrong": 3
+      },
+      {
+        "threshold": 0.5,
+        "cases": 9859,
+        "resolved": 6849,
+        "resolved_fraction": 0.6946952023531798,
+        "above": 10,
+        "wrong": 7
+      }
+    ],
+    "production_kernel_max_gap": 0.0
+  }
+}

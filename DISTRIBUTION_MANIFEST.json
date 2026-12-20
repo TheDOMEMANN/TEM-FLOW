@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "revision": "2026-10-05",
-  "file_count": 355,
+  "file_count": 359,
   "files": [
     {
       "path": ".gitattributes",
@@ -20,8 +20,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 4018,
-      "sha256": "4dfd3160aaffa5396b2dc5ff7a576c5418458d24d2a881d0d6ad7055427935f4"
+      "bytes": 4227,
+      "sha256": "e6fa430c33033bde48d9bc1e0397d7058882b2f213bfd138c57d3d4bbfea2282"
     },
     {
       "path": "CITATION.cff",
@@ -170,13 +170,13 @@
     },
     {
       "path": "Reproduce_Analyses/REVISION_MANIFEST.json",
-      "bytes": 3280,
-      "sha256": "6d45afd7ab1ea411caf2f48f3f2f32555fcd864f15f949950b9fa7566c2cb801"
+      "bytes": 3770,
+      "sha256": "481e9ae87ab0cb378651696b029e45e93d403ce96446d65cd70f7e29308d39ff"
     },
     {
       "path": "Reproduce_Analyses/REVISION_README.txt",
-      "bytes": 4416,
-      "sha256": "8837f9745572b7d5d466323f54fb9c36eaecf924d22696c873930cc03ead1004"
+      "bytes": 5208,
+      "sha256": "3f271e66b92001c25950f30a71e248d873b4298e9e16d8bcca6dd056c41f5516"
     },
     {
       "path": "Reproduce_Analyses/Repeat analyses.cmd",
@@ -480,8 +480,8 @@
     },
     {
       "path": "Reproduce_Analyses/repeat_revision_analyses.py",
-      "bytes": 8156,
-      "sha256": "dcf73cdc500dd1522333c61bb91b1de1118b2fbd82c4601ab17c6869d20a9612"
+      "bytes": 8413,
+      "sha256": "28089689ecc48ed5ea5db67a2d7c9668688519657cc276328b5122b14ecf87cb"
     },
     {
       "path": "Reproduce_Analyses/requirements-figures.txt",
@@ -509,6 +509,11 @@
       "sha256": "a90fac7e9dce88c9b2882fdf36267504e7702ad8b1c4d867136b677543c67deb"
     },
     {
+      "path": "Reproduce_Analyses/revision_code/brazzaville_report_error.py",
+      "bytes": 7322,
+      "sha256": "30c1574a57733aba9ea03000084aaa53830683188c051fe62a7af1f388925ae7"
+    },
+    {
       "path": "Reproduce_Analyses/revision_code/brazzaville_total_error.py",
       "bytes": 7979,
       "sha256": "dbbd8852a899ab82188b3b0699d9e7fe8292157ab01275eabf482f5bad65c0c9"
@@ -522,6 +527,11 @@
       "path": "Reproduce_Analyses/revision_code/uk_alternative_partitions.py",
       "bytes": 8216,
       "sha256": "149fc142800e245a01b89f02dbee8dc88e0896f0c9064facfc3e13e89c8e40bb"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_code/uk_joint_calibration.py",
+      "bytes": 9177,
+      "sha256": "ed609c3841640e3eaf736c4bf9b3f93e92734af65e4b9953bdcaecd4b5b4cf2b"
     },
     {
       "path": "Reproduce_Analyses/revision_code/uk_threshold_sweep.py",
@@ -569,6 +579,11 @@
       "sha256": "ca7cd87a9adb3a535d5c8d44e8a722fc2a535ef30048ff398353f40d27d2c2a5"
     },
     {
+      "path": "Reproduce_Analyses/revision_results/brazzaville_report_error/RESULTS.json",
+      "bytes": 3006,
+      "sha256": "3552b58c4ba9834734136e60c60a5ab9517c180f5d8446af0dc23b08b7f17645"
+    },
+    {
       "path": "Reproduce_Analyses/revision_results/brazzaville_total_error/RESULTS.json",
       "bytes": 2956,
       "sha256": "7bde411a787d70089839edc0e76b05091add9f78cf322f426e4df3896774e767"
@@ -582,6 +597,11 @@
       "path": "Reproduce_Analyses/revision_results/uk_alternative_partitions/RESULTS.json",
       "bytes": 2952,
       "sha256": "3244494530a1ca2536bbb83c242270aba526d16587a3d33cc025947ec25ed9d9"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_results/uk_joint_calibration/RESULTS.json",
+      "bytes": 8274,
+      "sha256": "ed561142069e85cb42ff682ef4eec1337645120b835d0bd3901b76f3915b655e"
     },
     {
       "path": "Reproduce_Analyses/revision_results/uk_threshold_sweep/RESULTS.json",
@@ -610,8 +630,8 @@
     },
     {
       "path": "SOURCE_MANIFEST.json",
-      "bytes": 43562,
-      "sha256": "d2200934657e4b1b41bdd257e46a04626dc83a69c4ec512c200e1f4513a7b502"
+      "bytes": 44124,
+      "sha256": "e21087305f802d146639b60ed16c0410d961b198d4add6589dcd744d4c56ce58"
     },
     {
       "path": "STRUCTURAL_REVISION.json",
