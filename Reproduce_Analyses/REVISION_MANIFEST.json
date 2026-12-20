@@ -1,11 +1,12 @@
 {
   "scope": "Array revision analyses: code, recorded results and the inputs they read.",
   "files": {
-    "REVISION_README.txt": "c24d6bb0795ea46ed35cc1574d46261ee51f0756b437a5d8957d5c34f57c083b",
+    "REVISION_README.txt": "8837f9745572b7d5d466323f54fb9c36eaecf924d22696c873930cc03ead1004",
     "repeat_revision_analyses.py": "dcf73cdc500dd1522333c61bb91b1de1118b2fbd82c4601ab17c6869d20a9612",
     "revision_code/brazzaville_aggregation_sweep.py": "c92c06993d54a2adad440647b1c33519cc8f51523a2264e7f53f8bf2b76ab731",
     "revision_code/brazzaville_conversion_perturbation.py": "a90fac7e9dce88c9b2882fdf36267504e7702ad8b1c4d867136b677543c67deb",
     "revision_code/brazzaville_total_error.py": "dbbd8852a899ab82188b3b0699d9e7fe8292157ab01275eabf482f5bad65c0c9",
+    "revision_code/make_revision_figures.py": "5bd090c8964064d3e9b4cbca8039bfd086afcc83c1fe040ec32504e42e4ada64",
     "revision_code/uk_alternative_partitions.py": "149fc142800e245a01b89f02dbee8dc88e0896f0c9064facfc3e13e89c8e40bb",
     "revision_code/uk_threshold_sweep.py": "eb36571c82911d96f952a7249c97dde0663bddffe7184b146a23ec1bf4f25bb5",
     "revision_results/brazzaville_aggregation_sweep/product_rows.csv": "5acabc22bb13181d1f97dffd2c9e3458670bbb89f43a9b3fba4d4ad7b7c0d62b",

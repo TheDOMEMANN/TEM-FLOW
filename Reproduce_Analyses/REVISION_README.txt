@@ -68,5 +68,13 @@ independent_lp_check (tools/revision_checks/independent_lp_check.py)
   This is a computational check by the author's own code, not an external
   review of the proof.
 
+FIGURES
+Figures 2 and 3 of the revised manuscript are drawn from recorded results by
+  python revision_code/make_revision_figures.py --output NEW_FOLDER
+(requires matplotlib; see requirements-figures.txt). Before drawing, the
+script checks the four Table 2 thresholds against recorded_results/decision
+and the paired width against 2/14. revision_figures holds the PDF and PNG
+versions; the script also writes EPS and 1200-dpi TIFF.
+
 These are retrospective scenario evaluations on derived survey quantities, not
 independent field validation.
