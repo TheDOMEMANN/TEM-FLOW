@@ -1,0 +1,17 @@
+{
+  "title": "UK total-variation intervals: threshold sweep 1-80%",
+  "selection": "temflow_tv intervals with positive group total, recorded_results/decision/INTERVALS.csv",
+  "threshold_rule": "Threshold is a fraction of the group total; at least = above, as in decision_analysis.py",
+  "submitted_thresholds_match_recorded_decisions": true,
+  "summary": {
+    "compartments": 9859,
+    "minimum_resolved_fraction": 0.010954457855766304,
+    "minimum_at_threshold": 0.12,
+    "wrong_range": [
+      2,
+      10
+    ],
+    "resolved_fraction_at_50pct": 0.850999087128512,
+    "resolved_fraction_at_80pct": 0.9905669946242013
+  }
+}

@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "revision": "2026-10-05",
-  "file_count": 342,
+  "file_count": 349,
   "files": [
     {
       "path": ".gitattributes",
@@ -20,8 +20,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 3643,
-      "sha256": "60116a462ee9ce64aca87bbefb85f39c79c84f9bad8125d187dcfc46de427547"
+      "bytes": 3903,
+      "sha256": "c7f5892efb78d207494548d8dff6bf71c1fa449c836441fa539b44188156611c"
     },
     {
       "path": "CITATION.cff",
@@ -170,13 +170,13 @@
     },
     {
       "path": "Reproduce_Analyses/REVISION_MANIFEST.json",
-      "bytes": 2183,
-      "sha256": "eedc7b707161baa9cfc57a3ac1692fc9873a7efcdd407d8f9021035c3583e1c8"
+      "bytes": 3165,
+      "sha256": "2c4e82a251b750fcb76f750f980413507daf2ed10253cc52b9682f03eb846786"
     },
     {
       "path": "Reproduce_Analyses/REVISION_README.txt",
-      "bytes": 2876,
-      "sha256": "b01b27ae4b8cb61d8743a69a9647a5bc1d8e947ad94a4b40a5678d8ce7120853"
+      "bytes": 3975,
+      "sha256": "c24d6bb0795ea46ed35cc1574d46261ee51f0756b437a5d8957d5c34f57c083b"
     },
     {
       "path": "Reproduce_Analyses/Repeat analyses.cmd",
@@ -480,8 +480,8 @@
     },
     {
       "path": "Reproduce_Analyses/repeat_revision_analyses.py",
-      "bytes": 6295,
-      "sha256": "a421867731c87bd7015a64bb0f2e3425abe0513893c0d2d812d9c7ec01397b88"
+      "bytes": 8156,
+      "sha256": "dcf73cdc500dd1522333c61bb91b1de1118b2fbd82c4601ab17c6869d20a9612"
     },
     {
       "path": "Reproduce_Analyses/requirements-figures.txt",
@@ -509,9 +509,19 @@
       "sha256": "a90fac7e9dce88c9b2882fdf36267504e7702ad8b1c4d867136b677543c67deb"
     },
     {
+      "path": "Reproduce_Analyses/revision_code/brazzaville_total_error.py",
+      "bytes": 7979,
+      "sha256": "dbbd8852a899ab82188b3b0699d9e7fe8292157ab01275eabf482f5bad65c0c9"
+    },
+    {
       "path": "Reproduce_Analyses/revision_code/uk_alternative_partitions.py",
       "bytes": 8216,
       "sha256": "149fc142800e245a01b89f02dbee8dc88e0896f0c9064facfc3e13e89c8e40bb"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_code/uk_threshold_sweep.py",
+      "bytes": 4359,
+      "sha256": "eb36571c82911d96f952a7249c97dde0663bddffe7184b146a23ec1bf4f25bb5"
     },
     {
       "path": "Reproduce_Analyses/revision_results/brazzaville_aggregation_sweep/RESULTS.json",
@@ -529,9 +539,29 @@
       "sha256": "ca7cd87a9adb3a535d5c8d44e8a722fc2a535ef30048ff398353f40d27d2c2a5"
     },
     {
+      "path": "Reproduce_Analyses/revision_results/brazzaville_total_error/RESULTS.json",
+      "bytes": 2956,
+      "sha256": "7bde411a787d70089839edc0e76b05091add9f78cf322f426e4df3896774e767"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_results/independent_lp_check/RESULTS.json",
+      "bytes": 254,
+      "sha256": "6e9fc4614b8a17402da58bd1ecde0f60177886098b7f0cf4e721f1d6062afe94"
+    },
+    {
       "path": "Reproduce_Analyses/revision_results/uk_alternative_partitions/RESULTS.json",
       "bytes": 2952,
       "sha256": "3244494530a1ca2536bbb83c242270aba526d16587a3d33cc025947ec25ed9d9"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_results/uk_threshold_sweep/RESULTS.json",
+      "bytes": 648,
+      "sha256": "797585d776cec762cc11fb7c41549a8f456658a8629eaed341a2bbd4362d9126"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_results/uk_threshold_sweep/sweep.csv",
+      "bytes": 3205,
+      "sha256": "19a6467017dd5685ac6706a52554a6a538f91039c173b6ae6f56b4cb36056c3b"
     },
     {
       "path": "Restart TEM-FLOW.cmd",
@@ -550,8 +580,8 @@
     },
     {
       "path": "SOURCE_MANIFEST.json",
-      "bytes": 41843,
-      "sha256": "0290208bd68bef0d6c58c3c7b94ac5c14ae4b886cc82a5c0596bfb95511b4056"
+      "bytes": 42805,
+      "sha256": "b799fc3b329b20dd51cba37fa291fda94111cf2fc90806ac65c8b5d3599cdc56"
     },
     {
       "path": "STRUCTURAL_REVISION.json",
@@ -1697,6 +1727,11 @@
       "path": "tools/package_release.py",
       "bytes": 7499,
       "sha256": "82a5fcafaa660f3c8635490699cc245b4991c02ceba26e1a144704cc4f302e25"
+    },
+    {
+      "path": "tools/revision_checks/independent_lp_check.py",
+      "bytes": 6868,
+      "sha256": "3b2a9336bc357e5f03c6c54fd2f6f0ccfc097c9daf066523503000462877bb72"
     },
     {
       "path": "tools/set_version.py",

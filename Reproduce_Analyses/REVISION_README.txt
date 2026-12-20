@@ -47,5 +47,26 @@ brazzaville_aggregation_sweep
   An earlier local version gave a single-market group the range [0, value];
   it reported 7.14% for 14 reports. The correct width is 0%.
 
+uk_threshold_sweep
+  Reclassifies the recorded UK total-variation intervals
+  (recorded_results/decision/INTERVALS.csv, positive group totals) at
+  thresholds of 1-80% of the group total. The 5, 10, 25 and 50% points are
+  checked against the recorded decisions.
+
+brazzaville_total_error
+  The archived total may be off by +/-delta (0, 5%, 10%) while the retained
+  reports stay exact. Bounds by linear programming, each checked against a
+  closed form; widths and robust decisions for both designs. delta = 0
+  reproduces Table 2 and Table 3 exactly.
+
+independent_lp_check (tools/revision_checks/independent_lp_check.py)
+  Compares the structural kernel's prospective widths with a direct
+  paired-allocation linear program on 300 random trees (seed fixed), every
+  destination and budget 0-2; two deliberately mutated kernels must be
+  detected. Run alone with:
+    python tools/revision_checks/independent_lp_check.py src 300
+  This is a computational check by the author's own code, not an external
+  review of the proof.
+
 These are retrospective scenario evaluations on derived survey quantities, not
 independent field validation.

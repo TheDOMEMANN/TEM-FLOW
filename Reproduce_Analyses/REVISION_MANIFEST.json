@@ -1,15 +1,21 @@
 {
   "scope": "Array revision analyses: code, recorded results and the inputs they read.",
   "files": {
-    "REVISION_README.txt": "b01b27ae4b8cb61d8743a69a9647a5bc1d8e947ad94a4b40a5678d8ce7120853",
-    "repeat_revision_analyses.py": "a421867731c87bd7015a64bb0f2e3425abe0513893c0d2d812d9c7ec01397b88",
+    "REVISION_README.txt": "c24d6bb0795ea46ed35cc1574d46261ee51f0756b437a5d8957d5c34f57c083b",
+    "repeat_revision_analyses.py": "dcf73cdc500dd1522333c61bb91b1de1118b2fbd82c4601ab17c6869d20a9612",
     "revision_code/brazzaville_aggregation_sweep.py": "c92c06993d54a2adad440647b1c33519cc8f51523a2264e7f53f8bf2b76ab731",
     "revision_code/brazzaville_conversion_perturbation.py": "a90fac7e9dce88c9b2882fdf36267504e7702ad8b1c4d867136b677543c67deb",
+    "revision_code/brazzaville_total_error.py": "dbbd8852a899ab82188b3b0699d9e7fe8292157ab01275eabf482f5bad65c0c9",
     "revision_code/uk_alternative_partitions.py": "149fc142800e245a01b89f02dbee8dc88e0896f0c9064facfc3e13e89c8e40bb",
+    "revision_code/uk_threshold_sweep.py": "eb36571c82911d96f952a7249c97dde0663bddffe7184b146a23ec1bf4f25bb5",
     "revision_results/brazzaville_aggregation_sweep/product_rows.csv": "5acabc22bb13181d1f97dffd2c9e3458670bbb89f43a9b3fba4d4ad7b7c0d62b",
     "revision_results/brazzaville_aggregation_sweep/RESULTS.json": "93475abb19ff3b3a2330daa632d9a4a04a0ce8c18c96429187efb6e86558cac2",
     "revision_results/brazzaville_conversion_perturbation/RESULTS.json": "ca7cd87a9adb3a535d5c8d44e8a722fc2a535ef30048ff398353f40d27d2c2a5",
+    "revision_results/brazzaville_total_error/RESULTS.json": "7bde411a787d70089839edc0e76b05091add9f78cf322f426e4df3896774e767",
+    "revision_results/independent_lp_check/RESULTS.json": "6e9fc4614b8a17402da58bd1ecde0f60177886098b7f0cf4e721f1d6062afe94",
     "revision_results/uk_alternative_partitions/RESULTS.json": "3244494530a1ca2536bbb83c242270aba526d16587a3d33cc025947ec25ed9d9",
+    "revision_results/uk_threshold_sweep/RESULTS.json": "797585d776cec762cc11fb7c41549a8f456658a8629eaed341a2bbd4362d9126",
+    "revision_results/uk_threshold_sweep/sweep.csv": "19a6467017dd5685ac6706a52554a6a538f91039c173b6ae6f56b4cb36056c3b",
     "inputs/cattle-movements-to-slaughterhouses-during-2010.csv": "23584327dde9a6f6e59efe1281204cdaf5b9f6a3c69aed9233e43c0c7c163875",
     "inputs/brazzaville/dt_produce_flows_retail_market.csv": "71b5e06c2af23ddc009df9281f33028d7dfc113578d6de02b4a4853d390287d1",
     "code/african_reporting.py": "85ae38a53bb3624f81c545659eb6b5da4669044473707a42faa5cc4beb3a9312",
@@ -17,6 +23,8 @@
     "code/production_tree.py": "a8953442fb1a388205b410210210e0310c8147d55b6fd0bf6b60088fbbb24b6c",
     "recorded_results/decision/RESULTS.json": "d9a1ada815bfb839aba35526334c98d6fbde5513e5d40ad43490c28b1c1cff82",
     "recorded_results/african_reporting/RESULTS.json": "123809889b82462351722a66d4f333f1e7ec408de204caf3b94c3297c854a8f6",
-    "recorded_results/african_reporting/product_thresholds.csv": "99dc156736d3f2d3bb3e33d00dee3ad2a71e43af3cca048e7faea3ee1261dbe3"
+    "recorded_results/african_reporting/product_thresholds.csv": "99dc156736d3f2d3bb3e33d00dee3ad2a71e43af3cca048e7faea3ee1261dbe3",
+    "recorded_results/african_reporting/threshold_summary.csv": "fb6fcb8114e6c6a1196d5283ff64bcbc5f5c795f5e8cdc199834a3613076b53f",
+    "recorded_results/decision/INTERVALS.csv": "98cf48bec0910d01d9ddce80ebb8ae942a47787f10ef6e007390bf2f51574635"
   }
 }
