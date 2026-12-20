@@ -1,0 +1,1097 @@
+{
+  "title": "External-data validation on FEWS NET cross-border trade (protocol V1-V3)",
+  "protocol": "validation_protocol/VALIDATION_PROTOCOL.txt v1.0.0",
+  "protocol_sha256": "5c0aba38f21b78c166256e1c52cd7ede03db81b9e93dfad274473aa83c6fd3f5",
+  "split": {
+    "fit": [
+      "2019-01",
+      "2021-12"
+    ],
+    "calibration": [
+      "2022-01",
+      "2022-12"
+    ],
+    "test": [
+      "2023-01",
+      "2025-02"
+    ]
+  },
+  "thresholds": [
+    0.05,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "series_months_excluded_for_conflict": 8,
+  "deviations_from_protocol": [],
+  "V1_interval_test": {
+    "primary_outbound": {
+      "tv_radius": 0.9973224242496527,
+      "box_radius": 0.9973224242496527,
+      "calibration_cases": 174,
+      "groups_with_test_cases": 9,
+      "metrics": {
+        "information_only": {
+          "compartments": 344,
+          "positive_compartments": 133,
+          "positive_coverage": 1.0,
+          "all_coverage": 1.0,
+          "joint_coordinate_coverage": 1,
+          "full_set_cases": 0,
+          "full_set_coverage": null,
+          "full_set_wilson95": null,
+          "median_positive_width_over_remainder": 1.0
+        },
+        "temflow_tv": {
+          "compartments": 344,
+          "positive_compartments": 133,
+          "positive_coverage": 0.7218045112781954,
+          "all_coverage": 0.8255813953488372,
+          "joint_coordinate_coverage": 0.8051948051948052,
+          "full_set_cases": 117,
+          "full_set_coverage": 0.7435897435897436,
+          "full_set_wilson95": [
+            0.6576092090168963,
+            0.8140832097627977
+          ],
+          "median_positive_width_over_remainder": 0.9973224242496527
+        },
+        "calibrated_box": {
+          "compartments": 344,
+          "positive_compartments": 133,
+          "positive_coverage": 0.7218045112781954,
+          "all_coverage": 0.8255813953488372,
+          "joint_coordinate_coverage": 0.8051948051948052,
+          "full_set_cases": 117,
+          "full_set_coverage": 0.7435897435897436,
+          "full_set_wilson95": [
+            0.6576092090168963,
+            0.8140832097627977
+          ],
+          "median_positive_width_over_remainder": 0.9973224242496527
+        }
+      },
+      "decisions": [
+        {
+          "method": "information_only",
+          "threshold": 0.05,
+          "cases": 344,
+          "resolved": 110,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.31976744186046513
+        },
+        {
+          "method": "information_only",
+          "threshold": 0.1,
+          "cases": 344,
+          "resolved": 114,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.3313953488372093
+        },
+        {
+          "method": "information_only",
+          "threshold": 0.25,
+          "cases": 344,
+          "resolved": 136,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.3953488372093023
+        },
+        {
+          "method": "information_only",
+          "threshold": 0.5,
+          "cases": 344,
+          "resolved": 159,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.4622093023255814
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.05,
+          "cases": 344,
+          "resolved": 110,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.31976744186046513
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.1,
+          "cases": 344,
+          "resolved": 114,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.3313953488372093
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.25,
+          "cases": 344,
+          "resolved": 136,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.3953488372093023
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.5,
+          "cases": 344,
+          "resolved": 159,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.4622093023255814
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.05,
+          "cases": 344,
+          "resolved": 110,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.31976744186046513
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.1,
+          "cases": 344,
+          "resolved": 114,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.3313953488372093
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.25,
+          "cases": 344,
+          "resolved": 136,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.3953488372093023
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.5,
+          "cases": 344,
+          "resolved": 159,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.4622093023255814
+        }
+      ],
+      "by_focal_country": {
+        "Malawi": {
+          "full_set_cases": 4,
+          "full_set_coverage": 1,
+          "positive_compartments": 4,
+          "positive_coverage": 1
+        },
+        "Tanzania": {
+          "full_set_cases": 79,
+          "full_set_coverage": 0.8987341772151899,
+          "positive_compartments": 89,
+          "positive_coverage": 0.8876404494382022
+        },
+        "Uganda": {
+          "full_set_cases": 34,
+          "full_set_coverage": 0.35294117647058826,
+          "positive_compartments": 40,
+          "positive_coverage": 0.325
+        }
+      },
+      "production_kernel_max_gap": 0.0,
+      "posthoc_diagnostic_remainder_mostly_unnamed": {
+        "Malawi": {
+          "test_cases_R_positive": 4,
+          "over_half_unnamed": 0
+        },
+        "Tanzania": {
+          "test_cases_R_positive": 79,
+          "over_half_unnamed": 9
+        },
+        "Uganda": {
+          "test_cases_R_positive": 34,
+          "over_half_unnamed": 23
+        }
+      }
+    },
+    "primary_inbound": {
+      "tv_radius": 0.15835897036488958,
+      "box_radius": 0.1583589703648896,
+      "calibration_cases": 103,
+      "groups_with_test_cases": 11,
+      "metrics": {
+        "information_only": {
+          "compartments": 472,
+          "positive_compartments": 173,
+          "positive_coverage": 1.0,
+          "all_coverage": 1.0,
+          "joint_coordinate_coverage": 1,
+          "full_set_cases": 0,
+          "full_set_coverage": null,
+          "full_set_wilson95": null,
+          "median_positive_width_over_remainder": 1.0
+        },
+        "temflow_tv": {
+          "compartments": 472,
+          "positive_compartments": 173,
+          "positive_coverage": 0.815028901734104,
+          "all_coverage": 0.9067796610169492,
+          "joint_coordinate_coverage": 0.8942307692307693,
+          "full_set_cases": 161,
+          "full_set_coverage": 0.8633540372670807,
+          "full_set_wilson95": [
+            0.8017737593520629,
+            0.9079991390258049
+          ],
+          "median_positive_width_over_remainder": 0.15835897036488958
+        },
+        "calibrated_box": {
+          "compartments": 472,
+          "positive_compartments": 173,
+          "positive_coverage": 0.815028901734104,
+          "all_coverage": 0.9067796610169492,
+          "joint_coordinate_coverage": 0.8942307692307693,
+          "full_set_cases": 161,
+          "full_set_coverage": 0.8633540372670807,
+          "full_set_wilson95": [
+            0.8017737593520629,
+            0.9079991390258049
+          ],
+          "median_positive_width_over_remainder": 0.15835897036488958
+        }
+      },
+      "decisions": [
+        {
+          "method": "information_only",
+          "threshold": 0.05,
+          "cases": 472,
+          "resolved": 186,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.3940677966101695
+        },
+        {
+          "method": "information_only",
+          "threshold": 0.1,
+          "cases": 472,
+          "resolved": 217,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.4597457627118644
+        },
+        {
+          "method": "information_only",
+          "threshold": 0.25,
+          "cases": 472,
+          "resolved": 248,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.5254237288135594
+        },
+        {
+          "method": "information_only",
+          "threshold": 0.5,
+          "cases": 472,
+          "resolved": 309,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.6546610169491526
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.05,
+          "cases": 472,
+          "resolved": 351,
+          "above": 123,
+          "wrong": 16,
+          "resolved_fraction": 0.7436440677966102
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.1,
+          "cases": 472,
+          "resolved": 391,
+          "above": 109,
+          "wrong": 17,
+          "resolved_fraction": 0.8283898305084746
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.25,
+          "cases": 472,
+          "resolved": 456,
+          "above": 96,
+          "wrong": 19,
+          "resolved_fraction": 0.9661016949152542
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.5,
+          "cases": 472,
+          "resolved": 462,
+          "above": 62,
+          "wrong": 28,
+          "resolved_fraction": 0.9788135593220338
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.05,
+          "cases": 472,
+          "resolved": 351,
+          "above": 123,
+          "wrong": 16,
+          "resolved_fraction": 0.7436440677966102
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.1,
+          "cases": 472,
+          "resolved": 391,
+          "above": 109,
+          "wrong": 17,
+          "resolved_fraction": 0.8283898305084746
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.25,
+          "cases": 472,
+          "resolved": 456,
+          "above": 96,
+          "wrong": 19,
+          "resolved_fraction": 0.9661016949152542
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.5,
+          "cases": 472,
+          "resolved": 462,
+          "above": 62,
+          "wrong": 28,
+          "resolved_fraction": 0.9788135593220338
+        }
+      ],
+      "by_focal_country": {
+        "Kenya": {
+          "full_set_cases": 125,
+          "full_set_coverage": 1,
+          "positive_compartments": 125,
+          "positive_coverage": 1
+        },
+        "Malawi": {
+          "full_set_cases": 36,
+          "full_set_coverage": 0.3888888888888889,
+          "positive_compartments": 48,
+          "positive_coverage": 0.3333333333333333
+        }
+      },
+      "production_kernel_max_gap": 0.0,
+      "posthoc_diagnostic_remainder_mostly_unnamed": {
+        "Kenya": {
+          "test_cases_R_positive": 125,
+          "over_half_unnamed": 0
+        },
+        "Malawi": {
+          "test_cases_R_positive": 36,
+          "over_half_unnamed": 0
+        }
+      }
+    },
+    "strict_outbound": {
+      "tv_radius": 0.8037627547918,
+      "box_radius": 0.8037627547918,
+      "calibration_cases": 39,
+      "groups_with_test_cases": 4,
+      "metrics": {
+        "information_only": {
+          "compartments": 82,
+          "positive_compartments": 48,
+          "positive_coverage": 1.0,
+          "all_coverage": 1.0,
+          "joint_coordinate_coverage": 1,
+          "full_set_cases": 0,
+          "full_set_coverage": null,
+          "full_set_wilson95": null,
+          "median_positive_width_over_remainder": 1.0
+        },
+        "temflow_tv": {
+          "compartments": 82,
+          "positive_compartments": 48,
+          "positive_coverage": 0.75,
+          "all_coverage": 0.8536585365853658,
+          "joint_coordinate_coverage": 0.8536585365853658,
+          "full_set_cases": 41,
+          "full_set_coverage": 0.8536585365853658,
+          "full_set_wilson95": [
+            0.7155654195751904,
+            0.9311575185870407
+          ],
+          "median_positive_width_over_remainder": 0.8037627547918
+        },
+        "calibrated_box": {
+          "compartments": 82,
+          "positive_compartments": 48,
+          "positive_coverage": 0.75,
+          "all_coverage": 0.8536585365853658,
+          "joint_coordinate_coverage": 0.8536585365853658,
+          "full_set_cases": 41,
+          "full_set_coverage": 0.8536585365853658,
+          "full_set_wilson95": [
+            0.7155654195751904,
+            0.9311575185870407
+          ],
+          "median_positive_width_over_remainder": 0.8037627547918
+        }
+      },
+      "decisions": [
+        {
+          "method": "information_only",
+          "threshold": 0.05,
+          "cases": 82,
+          "resolved": 28,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.34146341463414637
+        },
+        {
+          "method": "information_only",
+          "threshold": 0.1,
+          "cases": 82,
+          "resolved": 32,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.3902439024390244
+        },
+        {
+          "method": "information_only",
+          "threshold": 0.25,
+          "cases": 82,
+          "resolved": 34,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.4146341463414634
+        },
+        {
+          "method": "information_only",
+          "threshold": 0.5,
+          "cases": 82,
+          "resolved": 40,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.4878048780487805
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.05,
+          "cases": 82,
+          "resolved": 54,
+          "above": 24,
+          "wrong": 5,
+          "resolved_fraction": 0.6585365853658537
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.1,
+          "cases": 82,
+          "resolved": 53,
+          "above": 21,
+          "wrong": 5,
+          "resolved_fraction": 0.6463414634146342
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.25,
+          "cases": 82,
+          "resolved": 34,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.4146341463414634
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.5,
+          "cases": 82,
+          "resolved": 45,
+          "above": 0,
+          "wrong": 1,
+          "resolved_fraction": 0.5487804878048781
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.05,
+          "cases": 82,
+          "resolved": 54,
+          "above": 24,
+          "wrong": 5,
+          "resolved_fraction": 0.6585365853658537
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.1,
+          "cases": 82,
+          "resolved": 53,
+          "above": 21,
+          "wrong": 5,
+          "resolved_fraction": 0.6463414634146342
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.25,
+          "cases": 82,
+          "resolved": 34,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.4146341463414634
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.5,
+          "cases": 82,
+          "resolved": 45,
+          "above": 0,
+          "wrong": 1,
+          "resolved_fraction": 0.5487804878048781
+        }
+      ],
+      "by_focal_country": {
+        "Tanzania": {
+          "full_set_cases": 24,
+          "full_set_coverage": 1,
+          "positive_compartments": 25,
+          "positive_coverage": 1
+        },
+        "Uganda": {
+          "full_set_cases": 17,
+          "full_set_coverage": 0.6470588235294118,
+          "positive_compartments": 23,
+          "positive_coverage": 0.4782608695652174
+        }
+      },
+      "production_kernel_max_gap": 0.0,
+      "posthoc_diagnostic_remainder_mostly_unnamed": {
+        "Tanzania": {
+          "test_cases_R_positive": 24,
+          "over_half_unnamed": 0
+        },
+        "Uganda": {
+          "test_cases_R_positive": 17,
+          "over_half_unnamed": 6
+        }
+      }
+    },
+    "strict_inbound": {
+      "tv_radius": 0.0,
+      "box_radius": 0.0,
+      "calibration_cases": 29,
+      "groups_with_test_cases": 4,
+      "metrics": {
+        "information_only": {
+          "compartments": 64,
+          "positive_compartments": 35,
+          "positive_coverage": 1.0,
+          "all_coverage": 1.0,
+          "joint_coordinate_coverage": 1,
+          "full_set_cases": 0,
+          "full_set_coverage": null,
+          "full_set_wilson95": null,
+          "median_positive_width_over_remainder": 1.0
+        },
+        "temflow_tv": {
+          "compartments": 64,
+          "positive_compartments": 35,
+          "positive_coverage": 0.6571428571428571,
+          "all_coverage": 0.8125,
+          "joint_coordinate_coverage": 0.7931034482758621,
+          "full_set_cases": 29,
+          "full_set_coverage": 0.7931034482758621,
+          "full_set_wilson95": [
+            0.6160990959613211,
+            0.9015392980215897
+          ],
+          "median_positive_width_over_remainder": 0.0
+        },
+        "calibrated_box": {
+          "compartments": 64,
+          "positive_compartments": 35,
+          "positive_coverage": 0.6571428571428571,
+          "all_coverage": 0.8125,
+          "joint_coordinate_coverage": 0.7931034482758621,
+          "full_set_cases": 29,
+          "full_set_coverage": 0.7931034482758621,
+          "full_set_wilson95": [
+            0.6160990959613211,
+            0.9015392980215897
+          ],
+          "median_positive_width_over_remainder": 0.0
+        }
+      },
+      "decisions": [
+        {
+          "method": "information_only",
+          "threshold": 0.05,
+          "cases": 64,
+          "resolved": 2,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.03125
+        },
+        {
+          "method": "information_only",
+          "threshold": 0.1,
+          "cases": 64,
+          "resolved": 6,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.09375
+        },
+        {
+          "method": "information_only",
+          "threshold": 0.25,
+          "cases": 64,
+          "resolved": 14,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.21875
+        },
+        {
+          "method": "information_only",
+          "threshold": 0.5,
+          "cases": 64,
+          "resolved": 32,
+          "above": 0,
+          "wrong": 0,
+          "resolved_fraction": 0.5
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.05,
+          "cases": 64,
+          "resolved": 64,
+          "above": 34,
+          "wrong": 0,
+          "resolved_fraction": 1.0
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.1,
+          "cases": 64,
+          "resolved": 64,
+          "above": 32,
+          "wrong": 4,
+          "resolved_fraction": 1.0
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.25,
+          "cases": 64,
+          "resolved": 64,
+          "above": 22,
+          "wrong": 12,
+          "resolved_fraction": 1.0
+        },
+        {
+          "method": "temflow_tv",
+          "threshold": 0.5,
+          "cases": 64,
+          "resolved": 64,
+          "above": 12,
+          "wrong": 11,
+          "resolved_fraction": 1.0
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.05,
+          "cases": 64,
+          "resolved": 64,
+          "above": 34,
+          "wrong": 0,
+          "resolved_fraction": 1.0
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.1,
+          "cases": 64,
+          "resolved": 64,
+          "above": 32,
+          "wrong": 4,
+          "resolved_fraction": 1.0
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.25,
+          "cases": 64,
+          "resolved": 64,
+          "above": 22,
+          "wrong": 12,
+          "resolved_fraction": 1.0
+        },
+        {
+          "method": "calibrated_box",
+          "threshold": 0.5,
+          "cases": 64,
+          "resolved": 64,
+          "above": 12,
+          "wrong": 11,
+          "resolved_fraction": 1.0
+        }
+      ],
+      "by_focal_country": {
+        "Kenya": {
+          "full_set_cases": 23,
+          "full_set_coverage": 1,
+          "positive_compartments": 23,
+          "positive_coverage": 1
+        },
+        "Malawi": {
+          "full_set_cases": 6,
+          "full_set_coverage": 0,
+          "positive_compartments": 12,
+          "positive_coverage": 0
+        }
+      },
+      "production_kernel_max_gap": 0.0,
+      "posthoc_diagnostic_remainder_mostly_unnamed": {
+        "Kenya": {
+          "test_cases_R_positive": 23,
+          "over_half_unnamed": 0
+        },
+        "Malawi": {
+          "test_cases_R_positive": 6,
+          "over_half_unnamed": 0
+        }
+      }
+    }
+  },
+  "V2_observed_record_loss": {
+    "outbound|Malawi": {
+      "months": 74,
+      "lanes": 13,
+      "lost_lanes_distribution": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3+": 73
+      },
+      "share_months_within_single_loss": 0.0,
+      "share_months_two_or_more_lost": 1.0,
+      "per_lane_inactive_share": {
+        "Malawi|Dedza|Malawi>Mozambique": 0.32432432432432434,
+        "Malawi|Dedza|Malawi>Zimbabwe": 0.972972972972973,
+        "Malawi|Kolowiko|Malawi>Mozambique": 0.17567567567567569,
+        "Malawi|Makhanga|Malawi>Mozambique": 0.5,
+        "Malawi|Marine|Malawi>Mozambique": 0.0945945945945946,
+        "Malawi|Mbirima|Malawi>Tanzania": 0.3108108108108108,
+        "Malawi|Mchinji|Malawi>Zambia": 0.08108108108108109,
+        "Malawi|Mqocha|Malawi>Zambia": 0.08108108108108109,
+        "Malawi|Muloza|Malawi>Mozambique": 0.14864864864864866,
+        "Malawi|Muloza|Malawi>Zambia": 0.972972972972973,
+        "Malawi|Nayuchi|Malawi>Mozambique": 0.28378378378378377,
+        "Malawi|Nayuchi|Malawi>Zambia": 0.9864864864864865,
+        "Malawi|Songwe|Malawi>Tanzania": 0.1891891891891892
+      }
+    },
+    "outbound|Tanzania": {
+      "months": 74,
+      "lanes": 15,
+      "lost_lanes_distribution": {
+        "0": 0,
+        "1": 2,
+        "2": 21,
+        "3+": 51
+      },
+      "share_months_within_single_loss": 0.02702702702702703,
+      "share_months_two_or_more_lost": 0.972972972972973,
+      "per_lane_inactive_share": {
+        "Kenya|Isebania|Tanzania>Kenya": 0.04054054054054054,
+        "Kenya|Namanga|Tanzania>Kenya": 0.08108108108108109,
+        "Kenya|Taveta|Tanzania>Kenya": 0.05405405405405406,
+        "Malawi|Mbirima|Tanzania>Malawi": 0.20270270270270271,
+        "Malawi|Songwe|Tanzania>Malawi": 0.16216216216216217,
+        "Tanzania|Kibande|Tanzania>Burundi": 0.3783783783783784,
+        "Tanzania|Manyovu|Tanzania>Burundi": 0.04054054054054054,
+        "Tanzania|Rusumo|Tanzania>Rwanda": 0.04054054054054054,
+        "Tanzania|Tarakea|Tanzania>Burundi": 0.972972972972973,
+        "Tanzania|Tarakea|Tanzania>Kenya": 0.04054054054054054,
+        "Zambia|Lumi|Tanzania>Zambia": 0.5540540540540541,
+        "Zambia|Mpulungu|Tanzania>Democratic Republic of the Congo": 0.9864864864864865,
+        "Zambia|Mpulungu|Tanzania>Zambia": 0.5405405405405406,
+        "Zambia|Nakonde|Tanzania>Zambia": 0.5405405405405406,
+        "Zambia|Zombe|Tanzania>Zambia": 0.5540540540540541
+      }
+    },
+    "outbound|Uganda": {
+      "months": 74,
+      "lanes": 6,
+      "lost_lanes_distribution": {
+        "0": 2,
+        "1": 0,
+        "2": 27,
+        "3+": 45
+      },
+      "share_months_within_single_loss": 0.02702702702702703,
+      "share_months_two_or_more_lost": 0.972972972972973,
+      "per_lane_inactive_share": {
+        "South Sudan|Goc Machar|Uganda>South Sudan": 0.972972972972973,
+        "South Sudan|Nimule|Uganda>South Sudan": 0.02702702702702703,
+        "South Sudan|Vurra|Uganda>South Sudan": 0.43243243243243246,
+        "South Sudan|War War|Uganda>South Sudan": 0.972972972972973,
+        "Uganda|Busia|Uganda>Kenya": 0.22972972972972974,
+        "Uganda|Mpondwe|Uganda>Democratic Republic of the Congo": 0.06756756756756757
+      }
+    },
+    "outbound|Zambia": {
+      "months": 74,
+      "lanes": 5,
+      "lost_lanes_distribution": {
+        "0": 30,
+        "1": 2,
+        "2": 2,
+        "3+": 40
+      },
+      "share_months_within_single_loss": 0.43243243243243246,
+      "share_months_two_or_more_lost": 0.5675675675675675,
+      "per_lane_inactive_share": {
+        "Malawi|Mchinji|Zambia>Malawi": 0.08108108108108109,
+        "Malawi|Mqocha|Zambia>Malawi": 0.08108108108108109,
+        "Zambia|Lumi|Zambia>Tanzania": 0.5675675675675675,
+        "Zambia|Mpulungu|Zambia>Tanzania": 0.5405405405405406,
+        "Zambia|Nakonde|Zambia>Tanzania": 0.5405405405405406
+      }
+    },
+    "inbound|Democratic Republic of the Congo": {
+      "months": 74,
+      "lanes": 2,
+      "lost_lanes_distribution": {
+        "0": 1,
+        "1": 68,
+        "2": 5,
+        "3+": 0
+      },
+      "share_months_within_single_loss": 0.9324324324324325,
+      "share_months_two_or_more_lost": 0.06756756756756757,
+      "per_lane_inactive_share": {
+        "Uganda|Mpondwe|Uganda>Democratic Republic of the Congo": 0.06756756756756757,
+        "Zambia|Mpulungu|Tanzania>Democratic Republic of the Congo": 0.9864864864864865
+      }
+    },
+    "inbound|Kenya": {
+      "months": 74,
+      "lanes": 6,
+      "lost_lanes_distribution": {
+        "0": 33,
+        "1": 22,
+        "2": 14,
+        "3+": 5
+      },
+      "share_months_within_single_loss": 0.7432432432432432,
+      "share_months_two_or_more_lost": 0.25675675675675674,
+      "per_lane_inactive_share": {
+        "Kenya|Isebania|Tanzania>Kenya": 0.04054054054054054,
+        "Kenya|Namanga|Malawi>Kenya": 0.5405405405405406,
+        "Kenya|Namanga|Tanzania>Kenya": 0.08108108108108109,
+        "Kenya|Taveta|Tanzania>Kenya": 0.05405405405405406,
+        "Tanzania|Tarakea|Tanzania>Kenya": 0.04054054054054054,
+        "Uganda|Busia|Uganda>Kenya": 0.22972972972972974
+      }
+    },
+    "inbound|Malawi": {
+      "months": 74,
+      "lanes": 10,
+      "lost_lanes_distribution": {
+        "0": 39,
+        "1": 24,
+        "2": 5,
+        "3+": 6
+      },
+      "share_months_within_single_loss": 0.8513513513513513,
+      "share_months_two_or_more_lost": 0.14864864864864866,
+      "per_lane_inactive_share": {
+        "Malawi|Dedza|Mozambique>Malawi": 0.0945945945945946,
+        "Malawi|Kolowiko|Mozambique>Malawi": 0.08108108108108109,
+        "Malawi|Makhanga|Mozambique>Malawi": 0.1891891891891892,
+        "Malawi|Marine|Mozambique>Malawi": 0.0945945945945946,
+        "Malawi|Mbirima|Tanzania>Malawi": 0.20270270270270271,
+        "Malawi|Mchinji|Zambia>Malawi": 0.08108108108108109,
+        "Malawi|Mqocha|Zambia>Malawi": 0.08108108108108109,
+        "Malawi|Muloza|Mozambique>Malawi": 0.20270270270270271,
+        "Malawi|Nayuchi|Mozambique>Malawi": 0.08108108108108109,
+        "Malawi|Songwe|Tanzania>Malawi": 0.16216216216216217
+      }
+    },
+    "inbound|Tanzania": {
+      "months": 74,
+      "lanes": 10,
+      "lost_lanes_distribution": {
+        "0": 0,
+        "1": 20,
+        "2": 5,
+        "3+": 49
+      },
+      "share_months_within_single_loss": 0.2702702702702703,
+      "share_months_two_or_more_lost": 0.7297297297297297,
+      "per_lane_inactive_share": {
+        "Kenya|Isebania|Kenya>Tanzania": 0.4189189189189189,
+        "Kenya|Taveta|Kenya>Tanzania": 0.12162162162162163,
+        "Malawi|Mbirima|Malawi>Tanzania": 0.3108108108108108,
+        "Malawi|Songwe|Malawi>Tanzania": 0.1891891891891892,
+        "Tanzania|Kibande|Burundi>Tanzania": 0.6756756756756757,
+        "Tanzania|Manyovu|Burundi>Tanzania": 0.06756756756756757,
+        "Tanzania|Tarakea|Kenya>Tanzania": 0.04054054054054054,
+        "Zambia|Lumi|Zambia>Tanzania": 0.5675675675675675,
+        "Zambia|Mpulungu|Zambia>Tanzania": 0.5405405405405406,
+        "Zambia|Nakonde|Zambia>Tanzania": 0.5405405405405406
+      }
+    },
+    "inbound|Zambia": {
+      "months": 74,
+      "lanes": 8,
+      "lost_lanes_distribution": {
+        "0": 0,
+        "1": 3,
+        "2": 27,
+        "3+": 44
+      },
+      "share_months_within_single_loss": 0.04054054054054054,
+      "share_months_two_or_more_lost": 0.9594594594594594,
+      "per_lane_inactive_share": {
+        "Malawi|Mchinji|Malawi>Zambia": 0.08108108108108109,
+        "Malawi|Mqocha|Malawi>Zambia": 0.08108108108108109,
+        "Malawi|Muloza|Malawi>Zambia": 0.972972972972973,
+        "Malawi|Nayuchi|Malawi>Zambia": 0.9864864864864865,
+        "Zambia|Lumi|Tanzania>Zambia": 0.5540540540540541,
+        "Zambia|Mpulungu|Tanzania>Zambia": 0.5405405405405406,
+        "Zambia|Nakonde|Tanzania>Zambia": 0.5405405405405406,
+        "Zambia|Zombe|Tanzania>Zambia": 0.5540540540540541
+      }
+    },
+    "malawi_panel_all": {
+      "months": 80,
+      "lanes": 27,
+      "lost_lanes_distribution": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3+": 80
+      },
+      "share_months_within_single_loss": 0.0,
+      "share_months_two_or_more_lost": 1.0,
+      "per_lane_inactive_share": {
+        "Malawi|Dedza|Malawi>Mozambique": 0.275,
+        "Malawi|Dedza|Malawi>Zimbabwe": 0.975,
+        "Malawi|Dedza|Mozambique>Malawi": 0.0625,
+        "Malawi|Kolowiko|Malawi>Mozambique": 0.2125,
+        "Malawi|Kolowiko|Mozambique>Malawi": 0.05,
+        "Malawi|Makhanga|Malawi>Mozambique": 0.4625,
+        "Malawi|Makhanga|Mozambique>Malawi": 0.15,
+        "Malawi|Marine|Malawi>Mozambique": 0.0625,
+        "Malawi|Marine|Mozambique>Malawi": 0.0625,
+        "Malawi|Mbirima|Malawi>Tanzania": 0.3125,
+        "Malawi|Mbirima|Tanzania>Malawi": 0.1625,
+        "Malawi|Mchinji|Malawi>Zambia": 0.05,
+        "Malawi|Mchinji|Zambia>Malawi": 0.05,
+        "Malawi|Mqocha|Malawi>Tanzania": 0.9875,
+        "Malawi|Mqocha|Malawi>Zambia": 0.05,
+        "Malawi|Mqocha|Zambia>Malawi": 0.05,
+        "Malawi|Muloza|Malawi>Mozambique": 0.2125,
+        "Malawi|Muloza|Malawi>Zambia": 0.9625,
+        "Malawi|Muloza|Mozambique>Malawi": 0.175,
+        "Malawi|Muloza|Zambia>Malawi": 0.9875,
+        "Malawi|Nayuchi|Malawi>Mozambique": 0.2375,
+        "Malawi|Nayuchi|Malawi>Zambia": 0.9875,
+        "Malawi|Nayuchi|Mozambique>Malawi": 0.05,
+        "Malawi|Songwe|Malawi>Tanzania": 0.15,
+        "Malawi|Songwe|Mozambique>Malawi": 0.9625,
+        "Malawi|Songwe|Tanzania>Malawi": 0.1375,
+        "Malawi|Songwe|Zambia>Malawi": 0.9875
+      }
+    },
+    "malawi_panel_export": {
+      "months": 80,
+      "lanes": 14,
+      "lost_lanes_distribution": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3+": 80
+      },
+      "share_months_within_single_loss": 0.0,
+      "share_months_two_or_more_lost": 1.0,
+      "per_lane_inactive_share": {
+        "Malawi|Dedza|Malawi>Mozambique": 0.275,
+        "Malawi|Dedza|Malawi>Zimbabwe": 0.975,
+        "Malawi|Kolowiko|Malawi>Mozambique": 0.2125,
+        "Malawi|Makhanga|Malawi>Mozambique": 0.4625,
+        "Malawi|Marine|Malawi>Mozambique": 0.0625,
+        "Malawi|Mbirima|Malawi>Tanzania": 0.3125,
+        "Malawi|Mchinji|Malawi>Zambia": 0.05,
+        "Malawi|Mqocha|Malawi>Tanzania": 0.9875,
+        "Malawi|Mqocha|Malawi>Zambia": 0.05,
+        "Malawi|Muloza|Malawi>Mozambique": 0.2125,
+        "Malawi|Muloza|Malawi>Zambia": 0.9625,
+        "Malawi|Nayuchi|Malawi>Mozambique": 0.2375,
+        "Malawi|Nayuchi|Malawi>Zambia": 0.9875,
+        "Malawi|Songwe|Malawi>Tanzania": 0.15
+      }
+    },
+    "malawi_panel_import": {
+      "months": 80,
+      "lanes": 13,
+      "lost_lanes_distribution": {
+        "0": 0,
+        "1": 0,
+        "2": 4,
+        "3+": 76
+      },
+      "share_months_within_single_loss": 0.0,
+      "share_months_two_or_more_lost": 1.0,
+      "per_lane_inactive_share": {
+        "Malawi|Dedza|Mozambique>Malawi": 0.0625,
+        "Malawi|Kolowiko|Mozambique>Malawi": 0.05,
+        "Malawi|Makhanga|Mozambique>Malawi": 0.15,
+        "Malawi|Marine|Mozambique>Malawi": 0.0625,
+        "Malawi|Mbirima|Tanzania>Malawi": 0.1625,
+        "Malawi|Mchinji|Zambia>Malawi": 0.05,
+        "Malawi|Mqocha|Zambia>Malawi": 0.05,
+        "Malawi|Muloza|Mozambique>Malawi": 0.175,
+        "Malawi|Muloza|Zambia>Malawi": 0.9875,
+        "Malawi|Nayuchi|Mozambique>Malawi": 0.05,
+        "Malawi|Songwe|Mozambique>Malawi": 0.9625,
+        "Malawi|Songwe|Tanzania>Malawi": 0.1375,
+        "Malawi|Songwe|Zambia>Malawi": 0.9875
+      }
+    }
+  },
+  "V3_monitoring_cut": {
+    "retained_lanes": [
+      "South Sudan|Kaya|Uganda>South Sudan",
+      "South Sudan|Nimule|Uganda>South Sudan"
+    ],
+    "share_of_2023_2025_outbound_kg_on_retained_lanes": 0.3849308795378841,
+    "destinations_2023_2025": [
+      "Democratic Republic of the Congo",
+      "Kenya",
+      "Rwanda",
+      "South Sudan",
+      "Tanzania"
+    ],
+    "destinations_with_a_retained_lane": [
+      "South Sudan"
+    ],
+    "destinations_without_a_retained_lane": [
+      "Democratic Republic of the Congo",
+      "Kenya",
+      "Rwanda",
+      "Tanzania"
+    ],
+    "destination_shares_2023_2025": {
+      "Democratic Republic of the Congo": 0.004665,
+      "Kenya": 0.446148,
+      "Rwanda": 0.154653,
+      "South Sudan": 0.384931,
+      "Tanzania": 0.009603
+    },
+    "accounting_consequence": "Without an independent total, destination shares after the cut are not bounded by the records."
+  }
+}

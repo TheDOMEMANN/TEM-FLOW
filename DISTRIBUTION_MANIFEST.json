@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "revision": "2026-10-05",
-  "file_count": 359,
+  "file_count": 374,
   "files": [
     {
       "path": ".gitattributes",
@@ -20,8 +20,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 4227,
-      "sha256": "e6fa430c33033bde48d9bc1e0397d7058882b2f213bfd138c57d3d4bbfea2282"
+      "bytes": 4537,
+      "sha256": "92c0a918e95f1165813c0c61040c941c776c14acfa5d18a29332812ff325064f"
     },
     {
       "path": "CITATION.cff",
@@ -170,13 +170,13 @@
     },
     {
       "path": "Reproduce_Analyses/REVISION_MANIFEST.json",
-      "bytes": 3770,
-      "sha256": "481e9ae87ab0cb378651696b029e45e93d403ce96446d65cd70f7e29308d39ff"
+      "bytes": 5374,
+      "sha256": "50666732bb80afc0db022de23722d2f5d2bb7a11f506a9d7a1983d1079724a8e"
     },
     {
       "path": "Reproduce_Analyses/REVISION_README.txt",
-      "bytes": 5208,
-      "sha256": "3f271e66b92001c25950f30a71e248d873b4298e9e16d8bcca6dd056c41f5516"
+      "bytes": 6407,
+      "sha256": "75cca9cfb6d9cd6dfd059ccf14f86f7f6280f744c2e5dcd1ce502a272ac988f4"
     },
     {
       "path": "Reproduce_Analyses/Repeat analyses.cmd",
@@ -389,6 +389,41 @@
       "sha256": "3f5db86b89ca21201f46cf4da6127c466efffd5ca61712886a578592f608c2a7"
     },
     {
+      "path": "Reproduce_Analyses/inputs/validation/ATTRIBUTION_AND_LICENCE.txt",
+      "bytes": 1476,
+      "sha256": "afdd15c0c6de333c3e94cf36fb715e460ddab714c29924fa7c0003d99c8afa6d"
+    },
+    {
+      "path": "Reproduce_Analyses/inputs/validation/faostat_dtm_africa_intra_quantity.csv.gz",
+      "bytes": 4418480,
+      "sha256": "cdfd99f6f69aeb60a900f79c4a062fba9c771c83411365ebe9f4a280f6ef0449"
+    },
+    {
+      "path": "Reproduce_Analyses/inputs/validation/fewsnet_malawi_xbt.csv.gz",
+      "bytes": 320355,
+      "sha256": "bf07bf8438a4e5baa68038cfbe551e19a512552b97b7f3f58e004bd29cf2fc55"
+    },
+    {
+      "path": "Reproduce_Analyses/inputs/validation/fewsnet_tanzania_xbt.json.gz",
+      "bytes": 2697549,
+      "sha256": "9e20c6d57c0cd1b2bb01bc5be8b0b459fb8839980034addb6b4ff87910b7c61d"
+    },
+    {
+      "path": "Reproduce_Analyses/inputs/validation/fewsnet_uganda_xbt.csv.gz",
+      "bytes": 877442,
+      "sha256": "7c01b24992a7e4eccd907c07f775655755dc0b1a1fb223b05639c22d1c63079c"
+    },
+    {
+      "path": "Reproduce_Analyses/inputs/validation/hdx_metadata_malawi.json",
+      "bytes": 614,
+      "sha256": "b2c8e7b158cfba4bbc5dda53156621ace6ec28ef688d24ec247223e00c3b6877"
+    },
+    {
+      "path": "Reproduce_Analyses/inputs/validation/hdx_metadata_uganda.json",
+      "bytes": 612,
+      "sha256": "d0431b25f60a3147bd157ee2ce5262cf56b3f7ab03aa0cf8e8e1ff6e91987c26"
+    },
+    {
       "path": "Reproduce_Analyses/recorded_results/african_reporting/ATTRIBUTION_AND_LICENCE.txt",
       "bytes": 553,
       "sha256": "3d9330ed0575de84e7123b952a2749126cb5b0b01777ec0e09dc8cbca128043f"
@@ -480,8 +515,8 @@
     },
     {
       "path": "Reproduce_Analyses/repeat_revision_analyses.py",
-      "bytes": 8413,
-      "sha256": "28089689ecc48ed5ea5db67a2d7c9668688519657cc276328b5122b14ecf87cb"
+      "bytes": 9233,
+      "sha256": "6f0b0e72d395fc584a14b377fbeb46cf595c0f134f8f02026d42392c0964c924"
     },
     {
       "path": "Reproduce_Analyses/requirements-figures.txt",
@@ -519,6 +554,11 @@
       "sha256": "dbbd8852a899ab82188b3b0699d9e7fe8292157ab01275eabf482f5bad65c0c9"
     },
     {
+      "path": "Reproduce_Analyses/revision_code/faostat_extract_africa.py",
+      "bytes": 3040,
+      "sha256": "a2c2bb0b9c50d29a7c3c49969069bc5ef28bc6845b94819c96b030e7b191ac46"
+    },
+    {
       "path": "Reproduce_Analyses/revision_code/make_revision_figures.py",
       "bytes": 8019,
       "sha256": "5bd090c8964064d3e9b4cbca8039bfd086afcc83c1fe040ec32504e42e4ada64"
@@ -537,6 +577,16 @@
       "path": "Reproduce_Analyses/revision_code/uk_threshold_sweep.py",
       "bytes": 4359,
       "sha256": "eb36571c82911d96f952a7249c97dde0663bddffe7184b146a23ec1bf4f25bb5"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_code/validation_faostat_mirror.py",
+      "bytes": 9343,
+      "sha256": "a4f9d365a731b173cf6af27fb751e85648311f8b890660290a7a42bdbc5d6999"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_code/validation_fewsnet.py",
+      "bytes": 16846,
+      "sha256": "83beff5f95f4f90e693783ab7f714f002e77210cb7fd5c3665f3e1bc663280e5"
     },
     {
       "path": "Reproduce_Analyses/revision_figures/FIGURE_DATA.json",
@@ -614,6 +664,31 @@
       "sha256": "19a6467017dd5685ac6706a52554a6a538f91039c173b6ae6f56b4cb36056c3b"
     },
     {
+      "path": "Reproduce_Analyses/revision_results/validation_faostat_mirror/RESULTS.json",
+      "bytes": 5123,
+      "sha256": "deebf5dacd1e6286e960366a2759ba7d6430d65c7ed4fa1e63597f6b98157554"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_results/validation_fewsnet/RESULTS.json",
+      "bytes": 34694,
+      "sha256": "0b4490933560ca1ef0c8c869266774006207ed57393e24e880fc06a7af95d67e"
+    },
+    {
+      "path": "Reproduce_Analyses/revision_results/validation_fewsnet/V1_TEST_INTERVALS.csv",
+      "bytes": 229547,
+      "sha256": "42b5244da7794616f955ae440b9ef9ab945ddf737571fda44b7da5fd480dacfe"
+    },
+    {
+      "path": "Reproduce_Analyses/validation_protocol/VALIDATION_PROTOCOL.txt",
+      "bytes": 8157,
+      "sha256": "5c0aba38f21b78c166256e1c52cd7ede03db81b9e93dfad274473aa83c6fd3f5"
+    },
+    {
+      "path": "Reproduce_Analyses/validation_protocol/VALIDATION_PROTOCOL_LOCK.json",
+      "bytes": 1618,
+      "sha256": "0e4013b712fce0e9659e84862070600e10f846e630bf8ea23b1cf66a28e116fe"
+    },
+    {
       "path": "Restart TEM-FLOW.cmd",
       "bytes": 156,
       "sha256": "ad6d076b4f6be3515f23ab99db0bfe2c7394c5cb55d5565cf6abf6daea6500b8"
@@ -630,8 +705,8 @@
     },
     {
       "path": "SOURCE_MANIFEST.json",
-      "bytes": 44124,
-      "sha256": "e21087305f802d146639b60ed16c0410d961b198d4add6589dcd744d4c56ce58"
+      "bytes": 46236,
+      "sha256": "f754c5b0cd13daaf78b7ea62b8ee35737dde7e43cda281cc6f5f893505bf8796"
     },
     {
       "path": "STRUCTURAL_REVISION.json",
@@ -1775,8 +1850,8 @@
     },
     {
       "path": "tools/package_release.py",
-      "bytes": 7660,
-      "sha256": "a80c35092740144568bf7864c68c5b59765f43088a00cca97778a5ba88eee5d2"
+      "bytes": 7683,
+      "sha256": "5df4b772a1416a1fc51ed6dd216d33a62ae236b40d11f5b00aafb3792038ea2e"
     },
     {
       "path": "tools/revision_checks/independent_lp_check.py",

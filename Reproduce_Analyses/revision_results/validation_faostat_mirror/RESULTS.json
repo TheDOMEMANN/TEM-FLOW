@@ -1,0 +1,133 @@
+{
+  "title": "Recording precision from FAOSTAT mirror records (protocol V4)",
+  "protocol": "validation_protocol/VALIDATION_PROTOCOL.txt v1.0.0",
+  "protocol_sha256": "5c0aba38f21b78c166256e1c52cd7ede03db81b9e93dfad274473aa83c6fd3f5",
+  "calibration_years": [
+    2005,
+    2016
+  ],
+  "test_years": [
+    2017,
+    2023
+  ],
+  "pairs": "both records positive and flagged A (official)",
+  "staples": [
+    "Maize (corn)",
+    "Flour of maize",
+    "Rice",
+    "Rice, milled",
+    "Rice, broken",
+    "Husked rice",
+    "Wheat",
+    "Wheat and meslin flour",
+    "Sorghum",
+    "Millet",
+    "Beans, dry",
+    "Cow peas, dry",
+    "Pigeon peas, dry",
+    "Groundnuts, shelled",
+    "Cassava, dry",
+    "Flour of cassava",
+    "Refined sugar",
+    "Raw cane or beet sugar (centrifugal only)"
+  ],
+  "deviations_from_protocol": [],
+  "results": {
+    "all_items": {
+      "exporter_record_as_report": {
+        "calibration_pairs": 44973,
+        "test_pairs": 56570,
+        "e90": 4.142857142857143,
+        "test_coverage": 0.8956337281244476,
+        "test_coverage_tonnage_weighted": 0.9936796296959574,
+        "median_q_test": 0.5299015138454195,
+        "median_q_calibration": 0.5127840909090908,
+        "share_q_le_5pct_test": 0.14193035177656002,
+        "share_q_le_10pct_test": 0.20111366448647694,
+        "share_q_le_5pct_test_tonnage_weighted": 0.17742211145824205,
+        "share_q_le_10pct_test_tonnage_weighted": 0.27085250724133436
+      },
+      "importer_record_as_report": {
+        "calibration_pairs": 44973,
+        "test_pairs": 56570,
+        "e90": 5.428571428571429,
+        "test_coverage": 0.8695421601555595,
+        "test_coverage_tonnage_weighted": 0.9901141322240624,
+        "median_q_test": 0.5569721732813754,
+        "median_q_calibration": 0.53125,
+        "share_q_le_5pct_test": 0.1419833834187732,
+        "share_q_le_10pct_test": 0.20081315184726886,
+        "share_q_le_5pct_test_tonnage_weighted": 0.20724304408984554,
+        "share_q_le_10pct_test_tonnage_weighted": 0.3180771096118744
+      },
+      "country_pairs": 936,
+      "items": 419
+    },
+    "staples": {
+      "exporter_record_as_report": {
+        "calibration_pairs": 3681,
+        "test_pairs": 4446,
+        "e90": 6.75,
+        "test_coverage": 0.9003598740440846,
+        "test_coverage_tonnage_weighted": 0.9976860873578018,
+        "median_q_test": 0.5980508066346453,
+        "median_q_calibration": 0.6074054485981846,
+        "share_q_le_5pct_test": 0.14237516869095818,
+        "share_q_le_10pct_test": 0.1995051731893837,
+        "share_q_le_5pct_test_tonnage_weighted": 0.19728462305098882,
+        "share_q_le_10pct_test_tonnage_weighted": 0.3013649535693989
+      },
+      "importer_record_as_report": {
+        "calibration_pairs": 3681,
+        "test_pairs": 4446,
+        "e90": 10.062068965517241,
+        "test_coverage": 0.8744939271255061,
+        "test_coverage_tonnage_weighted": 0.9955808761725912,
+        "median_q_test": 0.6203273365839503,
+        "median_q_calibration": 0.6547008547008547,
+        "share_q_le_5pct_test": 0.1417004048582996,
+        "share_q_le_10pct_test": 0.200629779577148,
+        "share_q_le_5pct_test_tonnage_weighted": 0.21279048708831716,
+        "share_q_le_10pct_test_tonnage_weighted": 0.3375352408241587
+      },
+      "country_pairs": 447,
+      "items": 18
+    },
+    "staples_X_ge_1000t": {
+      "exporter_record_as_report": {
+        "calibration_pairs": 1323,
+        "test_pairs": 1559,
+        "e90": 1.1336080047086523,
+        "test_coverage": 0.90891597177678,
+        "test_coverage_tonnage_weighted": 0.9703699796608255,
+        "median_q_test": 0.42423588208873375,
+        "median_q_calibration": 0.502991452991453,
+        "share_q_le_5pct_test": 0.12828736369467608,
+        "share_q_le_10pct_test": 0.21808851828094933,
+        "share_q_le_5pct_test_tonnage_weighted": 0.1977556324825221,
+        "share_q_le_10pct_test_tonnage_weighted": 0.3023902899970542
+      },
+      "importer_record_as_report": {
+        "calibration_pairs": 1323,
+        "test_pairs": 1559,
+        "e90": 22.044117647058822,
+        "test_coverage": 0.8787684413085312,
+        "test_coverage_tonnage_weighted": 0.9983633426567856,
+        "median_q_test": 0.4594986134685638,
+        "median_q_calibration": 0.5275014922374106,
+        "share_q_le_5pct_test": 0.12700449005772932,
+        "share_q_le_10pct_test": 0.2193713919178961,
+        "share_q_le_5pct_test_tonnage_weighted": 0.22223875166545753,
+        "share_q_le_10pct_test_tonnage_weighted": 0.3530304739053605
+      },
+      "country_pairs": 254,
+      "items": 17
+    }
+  },
+  "brazzaville_at_staple_e90": {
+    "e": 6.75,
+    "results": null,
+    "note": "Staple e90 >= 1: a report then bounds nothing from below, so the Brazzaville re-run is not informative and was not made (protocol condition)."
+  },
+  "interpretation": "q measures disagreement between two official records (timing, transit, re-export and recording), not error against physical flows."
+}
