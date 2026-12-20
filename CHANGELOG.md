@@ -6,6 +6,7 @@ Software version remains 1.0.0. The structural kernel is unchanged; scripts for 
 - Reproduce_Analyses/revision_code adds the alternative UK month partitions, the Brazzaville conversion-factor perturbation and the Brazzaville aggregation sweep. Recorded outputs are in revision_results, hashed in REVISION_MANIFEST.json, and repeated by repeat_revision_analyses.py.
 - The aggregation sweep fixes a market alone in its group at its value; an earlier local version reported 7.14% instead of 0% for 14 single-market reports.
 - Also added: the UK threshold sweep (1-80%), the Brazzaville error-on-total scenario (delta 0, 5, 10%) and tools/revision_checks/independent_lp_check.py, an independent LP check of the kernel's prospective widths on 300 random trees with mutation detection.
+- Figures 2 and 3 of the revised manuscript: revision_code/make_revision_figures.py, outputs in revision_figures.
 - repeat_analyses.py and all files under recorded_results are byte-identical to the 5 October 2026 revision.
 
 # Dated source revision 5 October 2026
