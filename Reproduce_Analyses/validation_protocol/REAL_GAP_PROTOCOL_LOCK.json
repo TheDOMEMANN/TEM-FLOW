@@ -1,0 +1,12 @@
+{
+  "protocol": "REAL_GAP_PROTOCOL.txt",
+  "version": "1.0.0",
+  "fixed": "2026-12-21",
+  "protocol_sha256": "d96f511c7d2d9227109db63141fe20277b26b8c098e2c83bff38b8638f2be583",
+  "inputs_content_sha256": {
+    "fewsnet_malawi_xbt.csv.gz": "e8279f44bfa2be41625279d920008a38f219902b34945bd8e7f1796c249fd4fc",
+    "fewsnet_tanzania_xbt.json.gz": "f168a3852b68d201bcf687dc0b806f2f491e8e2d5f5a5bc9e131bd98d504795c",
+    "fewsnet_uganda_xbt.csv.gz": "f93a97903154567c33a89d31d9a300347da4752e43157ccabc50451677da2636"
+  },
+  "note": "Committed before validation_real_gaps.py existed and before any real-gap outcome was computed."
+}

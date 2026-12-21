@@ -1,0 +1,106 @@
+TEM-FLOW REAL-GAP REPLAY PROTOCOL
+Version 1.0.0, fixed 21 December 2026 (UTC+03:00), before any outcome below was computed.
+Author: Kibru Teshome Zeleke. Manuscript ARRAY-D-26-06723 (revision).
+
+PURPOSE
+The record-loss results of the manuscript use simulated losses. This protocol
+tests the framework under loss patterns that actually occurred: the sets of
+border crossings that published nothing in a month in the FEWS NET records.
+Each real pattern is imposed on months in which all records exist, so that
+the true allocation is known and the bounds can be checked against it.
+
+WHAT WAS KNOWN BEFORE THIS PROTOCOL WAS FIXED
+The outcomes of validation protocol v1.0.0 (V1-V4) and of the post-hoc
+sensitivity analyses in revision_code/validation_sensitivity.py, including
+the share of months in which each focal country's crossings were silent.
+No outcome of the analysis defined here (coverage, width, resolved or wrong
+conclusions under replayed gaps) was computed before this protocol and its
+lock file were committed.
+
+DATA
+The FEWS NET files D1-D3 of validation protocol v1.0.0 (same checksums, same
+preparation: pooling, conflict exclusion, kg, no Transit, "Published" rows
+only carry quantities).
+
+GROUPS AND RECORDS
+- A group is (direction, focal country, product), outbound (partners =
+  destination countries) and inbound (partners = source countries), as in V1.
+- Records are lanes reported by the focal country's own enumerators
+  (reporting_country = focal country), to avoid counting a flow twice when
+  both countries record it. Lane = reporting country + border point + source
+  + destination; each lane belongs to one partner.
+- Split as in V1: fit January 2019 - December 2021, calibration January -
+  December 2022, test January 2023 - February 2025. Secondary split, also
+  fixed now: fit October 2022 - September 2023, calibration October 2023 -
+  June 2024, test July 2024 - February 2025.
+- Fit lanes: the group's lanes with positive fit-period kg for the product. A
+  group needs at least two fit lanes and at least two partners.
+- Complete month: every fit lane has a Published row for the product and the
+  group total N (sum over fit lanes) is positive. Only complete calibration
+  and test months are used; the truth is the lane amounts that month.
+
+REAL GAP PATTERNS
+- A crossing (reporting country + border point) is silent in a month if it
+  has no Published row for any lane or product that month.
+- For a group, a real gap pattern is the set G of its fit lanes whose
+  crossings were silent in one month of January 2019 - February 2025.
+  Distinct non-empty patterns are kept; a pattern that removes every fit lane
+  is dropped (nothing remains to report). Each complete calibration or test
+  month is paired with every pattern of its group, except patterns taken from
+  that same month (none exist, since the month is complete).
+
+EVIDENCE AFTER A GAP, AND THE BOUNDS (TEM-FLOW)
+After pattern G the analyst sees the amounts of the surviving lanes, their
+sum S and, for each partner p, the surviving amount O_p. The lost mass
+L = N - S is not seen. Its expected fraction of the total is the fit-period
+share of the lost lanes, f_hat(G) = sum of fit kg over G / sum of fit kg over
+all fit lanes. The score of a case is |f - f_hat(G)|, f = L/N.
+Radius rho = calibration quantile of the scores by the rule of V1
+(sorted(a)[min(n, ceil(0.9(n+1))) - 1]), one radius per direction and split,
+pooled over groups and patterns.
+Bounds: f in [f_lo, f_hi] = [max(0, f_hat - rho), f_hat + rho]. If f_hi >= 1
+the lost mass is unbounded. Otherwise L in [S f_lo/(1-f_lo), S f_hi/(1-f_hi)]
+and N = S + L. Lost mass may go only to partners with a lane in G (the
+named partners of the lost lanes), and is carried as unnamed between them:
+for such a partner, amount in [O_p, O_p + L_hi]; for others, amount = O_p.
+Share bounds (amount / N), the exact extremes over the evidence set:
+- partner without a lost lane: [O_p / (S + L_hi), O_p / (S + L_lo)];
+- partner with a lost lane, when two or more partners have lost lanes:
+  [O_p / (S + L_hi), (O_p + L_hi) / (S + L_hi)];
+- the only partner with a lost lane (it receives all of L):
+  [(O_p + L_lo) / (S + L_lo), (O_p + L_hi) / (S + L_hi)].
+(O_p <= S makes (O_p + L)/(S + L) increasing in L.) When the lost mass is
+unbounded, L_hi = infinity: upper bounds of partners with a lost lane are 1
+and shares of partners without one have lower bound 0.
+
+COMPARATORS
+- Naive: treat silent crossings as zero flow (share = O_p / S, exact).
+- Exact total: the group total N is retained without error, so L = N - S is
+  known and partner amounts lie in [O_p, O_p + L] (the accounting assumption
+  of the Brazzaville analysis; coverage holds by construction and is
+  reported only as a check).
+
+OUTCOMES (test cases = complete test month x pattern; outbound and inbound
+and the two splits reported separately)
+1. Joint coverage: all partner shares of the case inside their bounds.
+   Target 90%. Reported with a Wilson 95% interval and a cluster bootstrap
+   95% interval over groups (10,000 replicates, seed 20261221).
+2. Lost-fraction coverage: f inside [f_lo, f_hi].
+3. Threshold conclusions at 5, 10, 25 and 50% of N for every partner:
+   resolved and wrong, for TEM-FLOW, Naive and Exact total. A conclusion
+   is "above" if the lower share bound >= t, "below" if the upper share
+   bound < t; wrong if the true share is on the other side.
+4. Usefulness: share of conclusions resolved with complete records (all
+   resolved, by definition) that are still resolved, and correct, after
+   the real gap.
+5. Counts: groups, complete months, patterns, cases.
+
+READING RULE
+- Validity: joint coverage is compared with the 90% target; no pass/fail
+  band beyond reporting whether 0.90 lies inside the cluster interval.
+- The key comparison is wrong conclusions: TEM-FLOW versus Naive. The claim
+  "carrying lost mass as unnamed prevents wrong conclusions that treating
+  gaps as zeros would make" is supported only if TEM-FLOW has fewer wrong
+  conclusions than Naive in both directions under the primary split.
+- All results are reported in the manuscript or Supplementary Information,
+  whatever they show. Deviations are listed with reasons in the results file.

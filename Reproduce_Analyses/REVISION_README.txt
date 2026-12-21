@@ -102,6 +102,21 @@ validation_faostat_mirror  (protocol V4)
   2017-2023. faostat_extract_africa.py rebuilds the shipped subset from the
   FAOSTAT bulk file.
 
+validation_sensitivity (revision_code/validation_sensitivity.py)
+  Post-hoc checks of the FEWS NET validation, specified after its results were
+  known (not in the protocol): coverage by number of fit-period partners;
+  cluster-bootstrap intervals over groups; a consistent missing-data rule
+  (explicit "No Data" for the product excludes the month); two alternative
+  time splits, one fitted after the late-2022 network change; record loss
+  counted only when a crossing published nothing.
+
+validation_real_gaps (revision_code/validation_real_gaps.py)
+  Real-gap replay under validation_protocol/REAL_GAP_PROTOCOL.txt, whose lock
+  was committed before this code. Real patterns of silent crossings are
+  imposed on complete months; TEM-FLOW bounds (lost mass carried as unnamed)
+  are compared with the truth, with treating gaps as zero, and with an exact
+  retained total.
+
 independent_lp_check (tools/revision_checks/independent_lp_check.py)
   Compares the structural kernel's prospective widths with a direct
   paired-allocation linear program on 300 random trees (seed fixed), every
