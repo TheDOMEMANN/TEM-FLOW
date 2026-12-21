@@ -40,6 +40,10 @@ ANALYSES = {
     "validation_fewsnet": ("validation_fewsnet.py", "inputs/validation", "recorded_results/decision"),
     "validation_faostat_mirror": ("validation_faostat_mirror.py", "inputs/validation",
                                   "recorded_results/african_reporting"),
+    # Post-hoc sensitivity analyses of the validation (specified after its results were known).
+    "validation_sensitivity": ("validation_sensitivity.py", "inputs/validation", "recorded_results/decision"),
+    # Real-gap replay (validation_protocol/REAL_GAP_PROTOCOL.txt, locked before this code).
+    "validation_real_gaps": ("validation_real_gaps.py", "inputs/validation", "recorded_results/decision"),
 }
 # The kernel check lives with the source (tools/revision_checks) and reads src/temflow.
 LP_CHECK = "independent_lp_check"
@@ -50,6 +54,7 @@ TRACKED_INPUTS = ["inputs/cattle-movements-to-slaughterhouses-during-2010.csv",
                   "inputs/validation/faostat_dtm_africa_intra_quantity.csv.gz",
                   "inputs/validation/ATTRIBUTION_AND_LICENCE.txt",
                   "validation_protocol/VALIDATION_PROTOCOL.txt", "validation_protocol/VALIDATION_PROTOCOL_LOCK.json",
+                  "validation_protocol/REAL_GAP_PROTOCOL.txt", "validation_protocol/REAL_GAP_PROTOCOL_LOCK.json",
                   "inputs/brazzaville/dt_produce_flows_retail_market.csv",
                   "code/african_reporting.py", "code/production_compositional.py", "code/production_tree.py",
                   "recorded_results/decision/RESULTS.json",

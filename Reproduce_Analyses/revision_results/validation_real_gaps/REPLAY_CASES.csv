@@ -1,0 +1,69 @@
+group,month,pattern_size,lanes,f,f_hat,f_covered,lost_unbounded,joint_covered,exact_joint_covered,split,direction
+outbound|Uganda|Beans (mixed),2023-01,1,2,0.9984393248,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2023-02,1,2,0.9978223603,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2023-05,1,2,0.9932614229,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2023-06,1,2,0.999288428,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2023-07,1,2,0.9999410319,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2023-10,1,2,0.9989625566,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2023-11,1,2,0.9997416591,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2023-12,1,2,0.9998443525,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2024-01,1,2,0.9979224497,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2024-02,1,2,0.9977647766,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2024-03,1,2,0.998571135,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2024-05,1,2,0.9965555794,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2024-06,1,2,0.9999043261,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2024-07,1,2,0.9825464228,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2024-08,1,2,0.9859119021,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2024-09,1,2,0.9642680985,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Beans (mixed),2025-01,1,2,0.9997769984,0.9888663517,True,True,True,True,primary,outbound
+outbound|Uganda|Maize Grain (White),2023-02,1,2,0.9998299718,0.9999900974,True,True,True,True,primary,outbound
+outbound|Uganda|Maize Grain (White),2023-03,1,2,0.9999914169,0.9999900974,True,True,True,True,primary,outbound
+outbound|Uganda|Maize Grain (White),2023-08,1,2,0.9999908455,0.9999900974,True,True,True,True,primary,outbound
+outbound|Uganda|Maize Grain (White),2024-02,1,2,0.9992296705,0.9999900974,True,True,True,True,primary,outbound
+outbound|Uganda|Maize Grain (White),2024-03,1,2,0.9999823661,0.9999900974,True,True,True,True,primary,outbound
+outbound|Uganda|Maize Grain (White),2024-04,1,2,0.9997303167,0.9999900974,True,True,True,True,primary,outbound
+outbound|Uganda|Maize Grain (White),2024-08,1,2,0.998061179,0.9999900974,True,True,True,True,primary,outbound
+outbound|Uganda|Millet,2023-12,1,2,0.9998767898,0.9991386828,True,True,True,True,primary,outbound
+outbound|Uganda|Millet,2024-02,1,2,0.9985969238,0.9991386828,True,True,True,True,primary,outbound
+outbound|Uganda|Millet,2024-03,1,2,0.9859378107,0.9991386828,True,True,True,True,primary,outbound
+outbound|Uganda|Millet,2024-04,1,2,0.9988395313,0.9991386828,True,True,True,True,primary,outbound
+outbound|Uganda|Millet,2024-05,1,2,0.99542474,0.9991386828,True,True,True,True,primary,outbound
+outbound|Uganda|Millet,2024-06,1,2,0.9979271103,0.9991386828,True,True,True,True,primary,outbound
+outbound|Uganda|Millet,2024-07,1,2,0.9890894156,0.9991386828,True,True,True,True,primary,outbound
+outbound|Uganda|Millet,2024-08,1,2,0.9963331017,0.9991386828,True,True,True,True,primary,outbound
+outbound|Uganda|Millet,2024-09,1,2,0.9993175088,0.9991386828,True,True,True,True,primary,outbound
+outbound|Uganda|Millet,2025-01,1,2,0.9995280771,0.9991386828,True,True,True,True,primary,outbound
+outbound|Uganda|Millet,2025-02,1,2,0.9987830564,0.9991386828,True,True,True,True,primary,outbound
+outbound|Uganda|Sorghum,2024-05,1,2,0.9981245049,0.9963236555,True,True,True,True,primary,outbound
+outbound|Uganda|Sorghum,2024-06,1,2,0.9974091792,0.9963236555,True,True,True,True,primary,outbound
+outbound|Uganda|Sorghum,2024-07,1,2,0.9971209714,0.9963236555,True,True,True,True,primary,outbound
+outbound|Uganda|Sorghum,2024-08,1,2,0.9987788453,0.9963236555,True,True,True,True,primary,outbound
+outbound|Uganda|Sorghum,2024-09,1,2,0.9967067737,0.9963236555,True,True,True,True,primary,outbound
+outbound|Uganda|Sorghum,2025-01,1,2,0.9999582975,0.9963236555,True,True,True,True,primary,outbound
+outbound|Tanzania|Beans (mixed),2024-08,2,5,0.3896793121,0.4782322172,True,True,True,True,secondary,outbound
+outbound|Tanzania|Beans (mixed),2024-08,3,5,0.6103206879,0.5217677828,True,True,True,True,secondary,outbound
+outbound|Uganda|Maize Flour,2024-07,1,2,0.1266328979,0.02432885906,True,False,True,True,secondary,outbound
+outbound|Uganda|Maize Flour,2024-08,1,2,0.04887585533,0.02432885906,True,False,True,True,secondary,outbound
+outbound|Uganda|Maize Flour,2024-09,1,2,0.0620711059,0.02432885906,True,False,True,True,secondary,outbound
+inbound|Kenya|Beans (Rosecoco),2024-07,1,3,4.631534209e-05,0.1170270479,True,False,True,True,secondary,inbound
+inbound|Kenya|Beans (Rosecoco),2024-07,2,3,7.900852475e-05,0.159641135,True,False,True,True,secondary,inbound
+inbound|Kenya|Beans (Rosecoco),2024-07,2,3,0.9999536847,0.8829729521,True,True,True,True,secondary,inbound
+inbound|Kenya|Cooking Banana (unspecified),2024-07,2,4,0.01665123766,0.3672848099,True,True,True,True,secondary,inbound
+inbound|Kenya|Cooking Banana (unspecified),2024-07,1,4,0.9724134201,0.6232953586,True,True,True,True,secondary,inbound
+inbound|Kenya|Cooking Banana (unspecified),2024-08,2,4,0.02737864088,0.3672848099,True,True,True,True,secondary,inbound
+inbound|Kenya|Cooking Banana (unspecified),2024-08,1,4,0.9450526071,0.6232953586,True,True,True,True,secondary,inbound
+inbound|Kenya|Cooking Banana (unspecified),2024-09,2,4,0.02385344972,0.3672848099,True,True,True,True,secondary,inbound
+inbound|Kenya|Cooking Banana (unspecified),2024-09,1,4,0.9722898021,0.6232953586,True,True,True,True,secondary,inbound
+inbound|Kenya|Cooking Banana (unspecified),2024-12,2,4,0.3612222572,0.3672848099,True,True,True,True,secondary,inbound
+inbound|Kenya|Cooking Banana (unspecified),2024-12,1,4,0.6174227098,0.6232953586,True,True,True,True,secondary,inbound
+inbound|Kenya|Gram Pulse (Green),2024-07,2,3,0.1009716941,0.1128381043,True,False,True,True,secondary,inbound
+inbound|Kenya|Gram Pulse (Green),2024-07,1,3,0.8990283059,0.8871618957,True,True,True,True,secondary,inbound
+inbound|Kenya|Gram Pulse (Green),2024-08,2,3,0.3573285028,0.1128381043,True,False,True,True,secondary,inbound
+inbound|Kenya|Gram Pulse (Green),2024-08,1,3,0.6426714972,0.8871618957,True,True,True,True,secondary,inbound
+inbound|Kenya|Gram Pulse (Green),2025-01,2,3,0.6314102564,0.1128381043,True,False,True,True,secondary,inbound
+inbound|Kenya|Gram Pulse (Green),2025-01,1,3,0.3685897436,0.8871618957,True,True,True,True,secondary,inbound
+inbound|Kenya|Soybean (unspecified),2024-08,1,2,0.1721311475,0.9943231653,False,True,False,True,secondary,inbound
+inbound|Kenya|Soybean (unspecified),2024-08,1,2,0.8278688525,0.005676834662,False,False,False,True,secondary,inbound
+inbound|Uganda|Cooking Banana (unspecified),2025-02,1,2,0.1265822785,9.97611915e-05,True,False,True,True,secondary,inbound
+inbound|Uganda|Rice (Milled),2024-08,1,2,0.99850732,0.9997929508,True,True,True,True,secondary,inbound
+inbound|Uganda|Salt,2025-01,2,3,0.3060306031,0.9902014488,True,True,True,True,secondary,inbound

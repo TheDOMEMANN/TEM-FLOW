@@ -1,0 +1,384 @@
+{
+  "title": "Real-gap replay (REAL_GAP_PROTOCOL.txt v1.0.0)",
+  "protocol_sha256": "d96f511c7d2d9227109db63141fe20277b26b8c098e2c83bff38b8638f2be583",
+  "series_months_excluded_for_conflict": 8,
+  "deviations_from_protocol": [],
+  "results": {
+    "primary|outbound": {
+      "radius_rho": 0.8480728743571528,
+      "calibration_scores": 31,
+      "test_cases": 41,
+      "groups": 4,
+      "test_months": 41,
+      "joint_coverage": 1.0,
+      "joint_wilson95": [
+        0.9143324298155681,
+        0.9999999999999999
+      ],
+      "joint_cluster_bootstrap95": [
+        1.0,
+        1.0
+      ],
+      "lost_fraction_coverage": 1.0,
+      "share_cases_lost_mass_unbounded": 1.0,
+      "exact_total_joint_coverage_check": 1.0,
+      "median_pattern_size": 1.0,
+      "conclusions": {
+        "0.05": {
+          "partner_cases": 82,
+          "temflow": {
+            "resolved": 41,
+            "resolved_fraction": 0.5,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.5
+          },
+          "naive": {
+            "resolved": 82,
+            "resolved_fraction": 1.0,
+            "wrong": 82,
+            "wrong_fraction_of_resolved": 1.0,
+            "resolved_and_correct_fraction": 0.0
+          },
+          "exact_total": {
+            "resolved": 82,
+            "resolved_fraction": 1.0,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 1.0
+          }
+        },
+        "0.1": {
+          "partner_cases": 82,
+          "temflow": {
+            "resolved": 41,
+            "resolved_fraction": 0.5,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.5
+          },
+          "naive": {
+            "resolved": 82,
+            "resolved_fraction": 1.0,
+            "wrong": 82,
+            "wrong_fraction_of_resolved": 1.0,
+            "resolved_and_correct_fraction": 0.0
+          },
+          "exact_total": {
+            "resolved": 82,
+            "resolved_fraction": 1.0,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 1.0
+          }
+        },
+        "0.25": {
+          "partner_cases": 82,
+          "temflow": {
+            "resolved": 0,
+            "resolved_fraction": 0.0,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": null,
+            "resolved_and_correct_fraction": 0.0
+          },
+          "naive": {
+            "resolved": 82,
+            "resolved_fraction": 1.0,
+            "wrong": 82,
+            "wrong_fraction_of_resolved": 1.0,
+            "resolved_and_correct_fraction": 0.0
+          },
+          "exact_total": {
+            "resolved": 82,
+            "resolved_fraction": 1.0,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 1.0
+          }
+        },
+        "0.5": {
+          "partner_cases": 82,
+          "temflow": {
+            "resolved": 0,
+            "resolved_fraction": 0.0,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": null,
+            "resolved_and_correct_fraction": 0.0
+          },
+          "naive": {
+            "resolved": 82,
+            "resolved_fraction": 1.0,
+            "wrong": 82,
+            "wrong_fraction_of_resolved": 1.0,
+            "resolved_and_correct_fraction": 0.0
+          },
+          "exact_total": {
+            "resolved": 82,
+            "resolved_fraction": 1.0,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 1.0
+          }
+        }
+      },
+      "wrong_total": {
+        "temflow": 0,
+        "naive": 328,
+        "exact_total": 0
+      },
+      "groups_built": 10
+    },
+    "primary|inbound": {
+      "groups_built": 2,
+      "test_cases": 0
+    },
+    "secondary|outbound": {
+      "radius_rho": 0.8248835277442141,
+      "calibration_scores": 27,
+      "test_cases": 5,
+      "groups": 2,
+      "test_months": 4,
+      "joint_coverage": 1.0,
+      "joint_wilson95": [
+        0.5655175352168251,
+        1.0
+      ],
+      "joint_cluster_bootstrap95": [
+        1.0,
+        1.0
+      ],
+      "lost_fraction_coverage": 1.0,
+      "share_cases_lost_mass_unbounded": 0.4,
+      "exact_total_joint_coverage_check": 1.0,
+      "median_pattern_size": 1.0,
+      "conclusions": {
+        "0.05": {
+          "partner_cases": 14,
+          "temflow": {
+            "resolved": 3,
+            "resolved_fraction": 0.21428571428571427,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.21428571428571427
+          },
+          "naive": {
+            "resolved": 14,
+            "resolved_fraction": 1.0,
+            "wrong": 5,
+            "wrong_fraction_of_resolved": 0.35714285714285715,
+            "resolved_and_correct_fraction": 0.6428571428571429
+          },
+          "exact_total": {
+            "resolved": 10,
+            "resolved_fraction": 0.7142857142857143,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.7142857142857143
+          }
+        },
+        "0.1": {
+          "partner_cases": 14,
+          "temflow": {
+            "resolved": 4,
+            "resolved_fraction": 0.2857142857142857,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.2857142857142857
+          },
+          "naive": {
+            "resolved": 14,
+            "resolved_fraction": 1.0,
+            "wrong": 4,
+            "wrong_fraction_of_resolved": 0.2857142857142857,
+            "resolved_and_correct_fraction": 0.7142857142857143
+          },
+          "exact_total": {
+            "resolved": 9,
+            "resolved_fraction": 0.6428571428571429,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.6428571428571429
+          }
+        },
+        "0.25": {
+          "partner_cases": 14,
+          "temflow": {
+            "resolved": 1,
+            "resolved_fraction": 0.07142857142857142,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.07142857142857142
+          },
+          "naive": {
+            "resolved": 14,
+            "resolved_fraction": 1.0,
+            "wrong": 2,
+            "wrong_fraction_of_resolved": 0.14285714285714285,
+            "resolved_and_correct_fraction": 0.8571428571428571
+          },
+          "exact_total": {
+            "resolved": 9,
+            "resolved_fraction": 0.6428571428571429,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.6428571428571429
+          }
+        },
+        "0.5": {
+          "partner_cases": 14,
+          "temflow": {
+            "resolved": 1,
+            "resolved_fraction": 0.07142857142857142,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.07142857142857142
+          },
+          "naive": {
+            "resolved": 14,
+            "resolved_fraction": 1.0,
+            "wrong": 2,
+            "wrong_fraction_of_resolved": 0.14285714285714285,
+            "resolved_and_correct_fraction": 0.8571428571428571
+          },
+          "exact_total": {
+            "resolved": 11,
+            "resolved_fraction": 0.7857142857142857,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.7857142857142857
+          }
+        }
+      },
+      "wrong_total": {
+        "temflow": 0,
+        "naive": 13,
+        "exact_total": 0
+      },
+      "groups_built": 8
+    },
+    "secondary|inbound": {
+      "radius_rho": 0.7106441101798493,
+      "calibration_scores": 57,
+      "test_cases": 22,
+      "groups": 7,
+      "test_months": 12,
+      "joint_coverage": 0.9090909090909091,
+      "joint_wilson95": [
+        0.7218505315839417,
+        0.9747045710090046
+      ],
+      "joint_cluster_bootstrap95": [
+        0.6,
+        1.0
+      ],
+      "lost_fraction_coverage": 0.9090909090909091,
+      "share_cases_lost_mass_unbounded": 0.6818181818181818,
+      "exact_total_joint_coverage_check": 1.0,
+      "median_pattern_size": 1.0,
+      "conclusions": {
+        "0.05": {
+          "partner_cases": 44,
+          "temflow": {
+            "resolved": 17,
+            "resolved_fraction": 0.38636363636363635,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.38636363636363635
+          },
+          "naive": {
+            "resolved": 44,
+            "resolved_fraction": 1.0,
+            "wrong": 15,
+            "wrong_fraction_of_resolved": 0.3409090909090909,
+            "resolved_and_correct_fraction": 0.6590909090909091
+          },
+          "exact_total": {
+            "resolved": 39,
+            "resolved_fraction": 0.8863636363636364,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.8863636363636364
+          }
+        },
+        "0.1": {
+          "partner_cases": 44,
+          "temflow": {
+            "resolved": 16,
+            "resolved_fraction": 0.36363636363636365,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.36363636363636365
+          },
+          "naive": {
+            "resolved": 44,
+            "resolved_fraction": 1.0,
+            "wrong": 17,
+            "wrong_fraction_of_resolved": 0.38636363636363635,
+            "resolved_and_correct_fraction": 0.6136363636363636
+          },
+          "exact_total": {
+            "resolved": 39,
+            "resolved_fraction": 0.8863636363636364,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.8863636363636364
+          }
+        },
+        "0.25": {
+          "partner_cases": 44,
+          "temflow": {
+            "resolved": 7,
+            "resolved_fraction": 0.1590909090909091,
+            "wrong": 2,
+            "wrong_fraction_of_resolved": 0.2857142857142857,
+            "resolved_and_correct_fraction": 0.11363636363636363
+          },
+          "naive": {
+            "resolved": 44,
+            "resolved_fraction": 1.0,
+            "wrong": 17,
+            "wrong_fraction_of_resolved": 0.38636363636363635,
+            "resolved_and_correct_fraction": 0.6136363636363636
+          },
+          "exact_total": {
+            "resolved": 40,
+            "resolved_fraction": 0.9090909090909091,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.9090909090909091
+          }
+        },
+        "0.5": {
+          "partner_cases": 44,
+          "temflow": {
+            "resolved": 2,
+            "resolved_fraction": 0.045454545454545456,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.045454545454545456
+          },
+          "naive": {
+            "resolved": 44,
+            "resolved_fraction": 1.0,
+            "wrong": 18,
+            "wrong_fraction_of_resolved": 0.4090909090909091,
+            "resolved_and_correct_fraction": 0.5909090909090909
+          },
+          "exact_total": {
+            "resolved": 42,
+            "resolved_fraction": 0.9545454545454546,
+            "wrong": 0,
+            "wrong_fraction_of_resolved": 0.0,
+            "resolved_and_correct_fraction": 0.9545454545454546
+          }
+        }
+      },
+      "wrong_total": {
+        "temflow": 2,
+        "naive": 67,
+        "exact_total": 0
+      },
+      "groups_built": 10
+    }
+  }
+}
